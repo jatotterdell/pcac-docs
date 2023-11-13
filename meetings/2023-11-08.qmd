@@ -1,0 +1,105 @@
+---
+title: 2023-11-08
+subtitle: Initial Meeting
+date: 2023-11-08
+date-modified: last-modified
+---
+
+Focus: platform trial in paediatric post-cardiac arrest care/manipulation
+
+## Acronyms
+
+-   **OHCA**: out-of-hospital cardiac arrest
+
+-   **IHCA**: in-hospital cardiac arrest
+
+-   **MAP**: mean arterial pressure
+
+-   **BP**: blood pressure
+
+## Blood pressure domain
+
+-   intervention: intravenous titrate pressors to achieve target MAP measured by arterial line for up to 72 hours? 5th -
+    25th percentile MAP for age, titrated to achieve BP following protocol based on cerebral autoregulation model
+
+```{=html}
+<!-- -->
+```
+-   recommended versus personalised target (auto-regulation)
+
+-   require arterial line (60% have at time of arrest?)
+
+-   duration of arrest?
+
+-   time since arrest? 12 hours too long?
+
+-   what heart needs and what brain needs may be different, may have harm on one but benefit on other
+
+-   titrate therapy
+
+-   be overly inclusive then take subset
+
+-   non-invasive blood pressure monitoring
+
+-   can record and store continuous blood line data in high frequency at Westmead, but not generally available.
+    Continuous waveform ABP tracings, substudy.
+
+-   burden of hyportension, better than single blood pressure points over time
+
+-   how to personalise the blood pressure target?
+
+    -   cerebral auto-regulation, S-shape curve, use combo of brain tissue oxygenation and arterial blood pressure to
+        compute how narrow the flat portion of curve is, and where from right/left perspective. Middle of plateau about
+        75th percentile for age...
+    -   challenge to do this dynamically is need more data to determine curve, minimum 4 hours of data to get initial
+        curve, more data, better curve. Have used in traumatic brain injury trial. Re-evaluate blood pressure goal every
+        4 hours, add more data into the curve. Safety factors baked in. Re-evaluate blood pressure and revise target
+        every 4-6 hours.
+    -   alternatively, do high low group: 10th percentile vs 75th percentile
+    -   stratify patients on analysis end
+    -   do calculations on bed-side laptop
+    -   may need cluster randomisation from an education/implementation perspective
+        -   may have trouble differentiating what is due to intervention and what is due to differences across centres.
+
+-   current recommendations? 5th-25th centile?
+
+-   benefit dynamic individualised target rather than static target, better or worse?
+
+    -   dose response?
+
+-   how long to maintain the intervention, target blood pressure for? Generally 72 hours, is that too long? *Reasonable
+    start point.* Do PCAC for 96 hours.Do collect data up to 96 hours in REDCap (the registry?).
+
+-   think about safety factors if shooting for higher blood pressure...
+
+    -   myocardial dysfunction
+    -   prevent potential harm trying to balance cardio-pulmonary and brain
+    -   don't want treating clinicians deviating from the protocol due to perceived risks
+
+-   include post-operative kids or exclude them
+
+-   stratify by severity of injury, duration/location of arrest?
+
+    -   Why stratify? Expect different outcomes? Or intervene differently?
+
+-   exclude non-ECMO?
+
+-   there's talk of a registry, so trial utilises existing registry?
+
+Only include kids who have potential to benefit (exclude unrecoverable).
+
+PICAC study? 6 hours, transport time puts in 7-8 hour window
+
+PAEDI-RESCUE study?
+
+![](2023-11-08.png)
+
+## Primary outcome:
+
+-   survival to hospital discharge and adequate score on paediatric cerebral palsy (PCP) scale
+    -   is survival to discharge a common endpoint?
+    -   any issues with it? Interventions alter length of stay but not survival? discharge alive earlier, but similar
+        outcomes overall by 6 months say?
+-   binary outcome, any power issues? Have 65 sites on registry but not all would participate in trial. 100s per group
+    or 1000s per group?
+

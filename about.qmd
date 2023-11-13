@@ -1,0 +1,70 @@
+---
+title: "About"
+---
+
+The aim is to conduct a trial similar to [STEPCARE](https://stepcare.org) trial but in the context of paediatrics. This
+site contains notes and documentation related to the planned trial.
+
+There is a registry, [PediRESQ](https://www.pedires-q.org) which has detailed observational data on pediatric cardiac
+arrests.
+
+## Acronyms
+
+ABG
+
+:   arterial blood gas test
+
+ANZICS
+
+:   Australian and New Zealand Intensive Care Society
+
+BP
+
+:   blood pressure
+
+CICU
+
+:   children's intensive care unit
+
+CPR
+
+:   cardiopulmonary resuscitation
+
+ECOM
+
+:   extracorporeal membrane oxygenation
+
+IHCA
+
+:   in-hospital cardiac arrest
+
+MAP
+
+:   mean arterial blood pressure
+
+OHCA
+
+:   out-of-hospital cardiac arrest
+
+PaO2
+
+:   partial pressure of oxygen in the arterial blood
+
+PCAC
+
+:   post--cardiac arrest care
+
+ROSC
+
+:   return of spontaneous circulation, defined as return of a perfusing heart rhythm accompanied by the presence of a
+    palpable central pulse
+
+## Terms
+
+hemodynamic instability
+
+:   occurs when there's abnormal or unstable blood pressure, which can cause inadequate blood flow to organs
+
+hypotension
+
+:   decrease in systemic blood pressure below accepted low values

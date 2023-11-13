@@ -1,0 +1,24 @@
+---
+title: "ANZIC PCAC Trial"
+---
+
+## Background
+
+The project aims to conduct a trial in pediatric post-cariac arrest care (PCAC) and blood pressure (BP) management.
+
+## Population
+
+-   Cardiac arrest (in hospital and out-of-hospital), children 0-18 years old.
+-   \>1 minute CPR and intubated and receive post cardiac arrest care in PICU
+-   within \<6 hours of ROSC
+
+## Intervention
+
+Mean arterial pressure (MAP) based on cerebral auto-regulation assessment versus aiming for target MAP of 5^th^ to
+25^th^ percentile for age. Use of titrate pressors to achieve individualised MAP for up to 72 hours measured by arterial
+line.
+
+## Primary Outcome
+
+Survival to hospital discharge with favourable neurologic outcome (Pediatric Cerebral Performance Category (PCPC) of 1-3
+or no change from baseline.

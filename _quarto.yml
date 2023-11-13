@@ -1,0 +1,32 @@
+project:
+  type: website
+
+website:
+  title: "ANZIC PCAC Trial"
+  description: "Homepage for trial documents."
+  page-navigation: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+
+  sidebar:
+    background: "#D9E3E4"
+    pinned: true
+    align: center
+    style: "docked"
+    search: true
+    collapse-level: 1
+    contents:
+      - auto: meetings
+      - auto: notes
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    mainfont: "Atkinson Hyperlegible"
+    css: styles.css
+    toc: true
+
+bibliography: assets/refs.bib
