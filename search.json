@@ -1,54 +1,5 @@
 [
   {
-    "objectID": "notes/map.html",
-    "href": "notes/map.html",
-    "title": "Mean Arterial Pressure Targets",
-    "section": "",
-    "text": "Have a look at Lim et al. (2023). As a bit of a summary (note this is in adults):\n\nBrain injury accounts for two-thirds of deaths in patients resuscitated from OHCA\nOne key element of neuroprotection is optimising cerebral blood flow, which is determined by mean arterial pressure (MAP) and cerebrovascular resistance\nThere is limited evidence on haemodynamic management after resuscitation, and the optimal MAP is unclear.\n\nFor paediatric post-cardiac arrest care (PCAC), have a look at Topjian et al. (2019) which covers many different facets of PCAC care. Focus of this trial is blood pressure management:\n\nhemodynamic instability after ROSC is common\nearly hypotension after pediatric cardiac arrest is associated with lower survival to hospital discharge\nwhen post–cardiac arrest hypotension is present, it is not clear whether increasing the blood pressure through administration of fluids and inotropes/vasopressors can mitigate harm.\n\nFor hemodynamic monitoring, the checklist is:\n\nset specific goals\nuse cardiac telemetry\nmonitor arterial blood pressure\nuse parenteral fluid bolus with or without inotropes or vasopressors to maintain a systolic blood pressure greater than the fifth percentile for age and sex"
-  },
-  {
-    "objectID": "notes/map.html#why-have-mean-arterial-pressure-map-targets",
-    "href": "notes/map.html#why-have-mean-arterial-pressure-map-targets",
-    "title": "Mean Arterial Pressure Targets",
-    "section": "",
-    "text": "Have a look at Lim et al. (2023). As a bit of a summary (note this is in adults):\n\nBrain injury accounts for two-thirds of deaths in patients resuscitated from OHCA\nOne key element of neuroprotection is optimising cerebral blood flow, which is determined by mean arterial pressure (MAP) and cerebrovascular resistance\nThere is limited evidence on haemodynamic management after resuscitation, and the optimal MAP is unclear.\n\nFor paediatric post-cardiac arrest care (PCAC), have a look at Topjian et al. (2019) which covers many different facets of PCAC care. Focus of this trial is blood pressure management:\n\nhemodynamic instability after ROSC is common\nearly hypotension after pediatric cardiac arrest is associated with lower survival to hospital discharge\nwhen post–cardiac arrest hypotension is present, it is not clear whether increasing the blood pressure through administration of fluids and inotropes/vasopressors can mitigate harm.\n\nFor hemodynamic monitoring, the checklist is:\n\nset specific goals\nuse cardiac telemetry\nmonitor arterial blood pressure\nuse parenteral fluid bolus with or without inotropes or vasopressors to maintain a systolic blood pressure greater than the fifth percentile for age and sex"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "ANZIC PCAC Trial",
-    "section": "",
-    "text": "The project aims to conduct a trial in pediatric post-cariac arrest care (PCAC) and blood pressure (BP) management."
-  },
-  {
-    "objectID": "index.html#background",
-    "href": "index.html#background",
-    "title": "ANZIC PCAC Trial",
-    "section": "",
-    "text": "The project aims to conduct a trial in pediatric post-cariac arrest care (PCAC) and blood pressure (BP) management."
-  },
-  {
-    "objectID": "index.html#population",
-    "href": "index.html#population",
-    "title": "ANZIC PCAC Trial",
-    "section": "Population",
-    "text": "Population\n\nCardiac arrest (in hospital and out-of-hospital), children 0-18 years old.\n&gt;1 minute CPR and intubated and receive post cardiac arrest care in PICU\nwithin &lt;6 hours of ROSC"
-  },
-  {
-    "objectID": "index.html#intervention",
-    "href": "index.html#intervention",
-    "title": "ANZIC PCAC Trial",
-    "section": "Intervention",
-    "text": "Intervention\nMean arterial pressure (MAP) based on cerebral auto-regulation assessment versus aiming for target MAP of 5th to 25th percentile for age. Use of titrate pressors to achieve individualised MAP for up to 72 hours measured by arterial line."
-  },
-  {
-    "objectID": "index.html#primary-outcome",
-    "href": "index.html#primary-outcome",
-    "title": "ANZIC PCAC Trial",
-    "section": "Primary Outcome",
-    "text": "Primary Outcome\nSurvival to hospital discharge with favourable neurologic outcome (Pediatric Cerebral Performance Category (PCPC) of 1-3 or no change from baseline."
-  },
-  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
@@ -67,34 +18,151 @@
     "href": "about.html#terms",
     "title": "About",
     "section": "Terms",
-    "text": "Terms\n\nhemodynamic instability\n\noccurs when there’s abnormal or unstable blood pressure, which can cause inadequate blood flow to organs\n\nhypotension\n\ndecrease in systemic blood pressure below accepted low values"
+    "text": "Terms\n\nhemodynamic instability\n\noccurs when there’s abnormal or unstable blood pressure, which can cause inadequate blood flow to organs\n\nhypertension\n\nhigh blood pressure\n\nhypotension\n\ndecrease in systemic blood pressure below accepted low values"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "ANZIC PCAC Trial",
+    "section": "",
+    "text": "The project aims to conduct a trial in pediatric post-cardiac arrest care (PCAC) and blood pressure (BP) management. Something similar to STEPCARE.\nBasic management for patients who have suffered a cardiac arrest and are admitted to an ICU includes setting goals for physiological parameters such as sedation, temperature, and blood pressure. However, optimal targets are unknown."
+  },
+  {
+    "objectID": "index.html#background",
+    "href": "index.html#background",
+    "title": "ANZIC PCAC Trial",
+    "section": "",
+    "text": "The project aims to conduct a trial in pediatric post-cardiac arrest care (PCAC) and blood pressure (BP) management. Something similar to STEPCARE.\nBasic management for patients who have suffered a cardiac arrest and are admitted to an ICU includes setting goals for physiological parameters such as sedation, temperature, and blood pressure. However, optimal targets are unknown."
+  },
+  {
+    "objectID": "index.html#population",
+    "href": "index.html#population",
+    "title": "ANZIC PCAC Trial",
+    "section": "Population",
+    "text": "Population\n\nCardiac arrest (in hospital and out-of-hospital), children 0-18 years old.\n&gt;1 minute CPR and intubated and receive post cardiac arrest care in PICU\nwithin &lt;6 hours of ROSC"
+  },
+  {
+    "objectID": "index.html#intervention",
+    "href": "index.html#intervention",
+    "title": "ANZIC PCAC Trial",
+    "section": "Intervention",
+    "text": "Intervention\nMean arterial pressure (MAP) based on cerebral auto-regulation assessment versus aiming for target MAP of 5th to 25th percentile for age. Use of titrate pressors to achieve individualised MAP for up to 72 hours measured by arterial line (e.g. https://doi.org/10.1097/pcc.0000000000002495 or Martin et al. (2022)?)."
+  },
+  {
+    "objectID": "index.html#primary-outcome",
+    "href": "index.html#primary-outcome",
+    "title": "ANZIC PCAC Trial",
+    "section": "Primary Outcome",
+    "text": "Primary Outcome\nSurvival to hospital discharge (STHD) with favourable neurologic outcome (Pediatric Cerebral Performance Category (PCPC) of 1-3 or no change from baseline.\n\n\n\n\n\n\nNote\n\n\n\nThe above is a composite outcome. What’s the advantage of looking at these outcomes jointly rather than independently? Expect STHD to be very common or very uncommon? Better discrimination of effect from PCPC? Which component would dominate (i.e. cause more patients to meet the outcome)? Just look at survival as primary?\nAre there any issues with using STHD, as opposed to something like 30-day survival? Why is this preferred? Limitations to due use of registry? What if intervention shortens hospital stay, but otherwise does not affect survival, or vice-versa? Will survival to hospital discharge look better just because patients are discharged earlier [e.g. more likely to still be alive earlier in calendar time], or look worse because they are discharged later? Unlikely to materially matter? Is STHD the standard endpoint in cardiac arrest trials? Does this correlate with longer term survival, which is ultimately of interest?\nIn STEPCARE, the primary outcome is 6-month all-cause mortality.\nWhat does PCPC look like at baseline?"
+  },
+  {
+    "objectID": "index.html#effect-size",
+    "href": "index.html#effect-size",
+    "title": "ANZIC PCAC Trial",
+    "section": "Effect Size",
+    "text": "Effect Size\nFrom STEPCARE\n\nPrevious RCTs of cardiac arrest in the intensive care setting have based calculations on a minimal important difference corresponding to an absolute risk reduction (ARR) of up to 25%… With an overall survival of less than 50% we suggest a trial should strive for detecting or rejecting a 5% ARR risk reduction (clinically highly relevant but also realistic in terms of expectations on an intervention).\nTo demonstrate a relative risk of 0.91 with 90% power at a significance level of 0.05, 1638 participants are required in each group, a total of 3278 participants. The sample size calculation corresponds to a relative risk reduction (RRR) of 9.3%, and an ARR of 5.6%.\n\nWhat is a realistic effect size?"
+  },
+  {
+    "objectID": "index.html#sample-size",
+    "href": "index.html#sample-size",
+    "title": "ANZIC PCAC Trial",
+    "section": "Sample Size",
+    "text": "Sample Size\nWhat is feasible?"
+  },
+  {
+    "objectID": "notes/map.html",
+    "href": "notes/map.html",
+    "title": "Mean Arterial Pressure Targets",
+    "section": "",
+    "text": "Cardiac cycle events can be divided into diastole and systole. Diastole represents ventricular filling, and systole represents ventricular contraction/ejection. The definition of mean arterial pressure (MAP) is the average arterial pressure throughout one cardiac cycle, systole, and diastole. MAP is influenced by cardiac output and systemic vascular resistance, each of which is influenced by several variables.\nA common method used to estimate the MAP is the following formula: MAP = DP + 1/3(SP – DP) or MAP = DP + 1/3(PP), where DP is the diastolic blood pressure, SP is the systolic blood pressure, and PP is the pulse pressure.",
+    "crumbs": [
+      "Home",
+      "Notes",
+      "Mean Arterial Pressure Targets"
+    ]
+  },
+  {
+    "objectID": "notes/map.html#what-is-mean-arterial-pressure-map",
+    "href": "notes/map.html#what-is-mean-arterial-pressure-map",
+    "title": "Mean Arterial Pressure Targets",
+    "section": "",
+    "text": "Cardiac cycle events can be divided into diastole and systole. Diastole represents ventricular filling, and systole represents ventricular contraction/ejection. The definition of mean arterial pressure (MAP) is the average arterial pressure throughout one cardiac cycle, systole, and diastole. MAP is influenced by cardiac output and systemic vascular resistance, each of which is influenced by several variables.\nA common method used to estimate the MAP is the following formula: MAP = DP + 1/3(SP – DP) or MAP = DP + 1/3(PP), where DP is the diastolic blood pressure, SP is the systolic blood pressure, and PP is the pulse pressure.",
+    "crumbs": [
+      "Home",
+      "Notes",
+      "Mean Arterial Pressure Targets"
+    ]
+  },
+  {
+    "objectID": "notes/map.html#why-have-map-targets",
+    "href": "notes/map.html#why-have-map-targets",
+    "title": "Mean Arterial Pressure Targets",
+    "section": "Why have MAP targets?",
+    "text": "Why have MAP targets?\nHave a look at Lim et al. (2023). As a bit of a summary (note this is in adults):\n\nBrain injury accounts for two-thirds of deaths in patients resuscitated from OHCA\nOne key element of neuroprotection is optimising cerebral blood flow, which is determined by MAP and cerebrovascular resistance\nThere is limited evidence on haemodynamic management after resuscitation, and the optimal MAP is unclear.\n\nFor paediatric post-cardiac arrest care (PCAC), have a look at Topjian et al. (2019) which covers many different facets of PCAC care. Focus of this trial is blood pressure management:\n\nhemodynamic instability after ROSC is common\nearly hypotension after pediatric cardiac arrest is associated with lower survival to hospital discharge\nwhen post–cardiac arrest hypotension is present, it is not clear whether increasing the blood pressure through administration of fluids and inotropes/vasopressors can mitigate harm.\n\nFor hemodynamic monitoring, the checklist is:\n\nset specific goals\nuse cardiac telemetry\nmonitor arterial blood pressure\nuse parenteral fluid bolus with or without inotropes or vasopressors to maintain a systolic blood pressure greater than the fifth percentile for age and sex",
+    "crumbs": [
+      "Home",
+      "Notes",
+      "Mean Arterial Pressure Targets"
+    ]
+  },
+  {
+    "objectID": "notes/planning.html",
+    "href": "notes/planning.html",
+    "title": "Planning Notes",
+    "section": "",
+    "text": "Response to initial questions was provided on 2023-11-13. The following summarises some of these responses\nQ16. Do you have any design features in mind?\n\npragmatic\nhealthcare-embedded\nadaptation: sample size\nregistry (Pedires-Q) embedded\n\nQ20. Brief statement of the research question.\nI want to know whether aiming for an personalised target MAP based on cerebral auto-regulation assessment is better than (alternative treatment strategy/ies) aiming for a target MAP of 5th - 25th percentile for age? [maybe consider a usual care arm, which is &gt;5th, but not often achieved] among children who are early post cardiac arrest and who don’t have severe existing brain injury, with respect to its average effect on the (outcome/s) survival to hospital discharge with favorable neurologic outcome (Pediatric Cerebral Performance Category of 1-3 or no change from baseline).\nQ28. What is the broad population or condition of interest?\nCardiac arrest (in hospital and out-of-hospital), children 0-18 years old?\nQ30. Location/setting?\nPICU\nQ35. What kind of decision do you want to inform?\nTo recommend strategy for a group/population\nQ36. Name of drug/procedure\nTitrate pressors (or give fluid/blood) to achieve a individualized MAP for up to 72hr measured by arterial line (continuous) (intravenous)\nQ43. With what contingency if treatment cannot be implemented as planned?\nClinician to re-set target BP at their discretion? Eg if target not achieved despite adequate cardiac filling and NA, Adr &gt;0.1?\nQ55. What (possibly unmeasurable) outcome/ effect are you hoping to achieve with the intervention?\nLong term survival with favourable neurological function\nQ57. What measurable quantity do you propose to use to capture/ measure the outcome?\nPediatric Cerebral Performance Category\nQ58. When do you propose to capture/ measure the endpoint?\nAt the time of hospital discharge or X days post-enrolment, whichever is first\nQ59. How and by whom will the endpoint be captured/ measured?\nBlinded clinician trained to score\nQ61. Apart from the intervention/ comparator, what other factors are important drivers of the endpoint?\nAll other aspects of intensive care, site factors, individual factors (age, baseline severity,…)",
+    "crumbs": [
+      "Home",
+      "Notes",
+      "Planning Notes"
+    ]
   },
   {
     "objectID": "meetings/2023-11-08.html",
     "href": "meetings/2023-11-08.html",
     "title": "2023-11-08",
     "section": "",
-    "text": "Focus: platform trial in paediatric post-cardiac arrest care/manipulation"
+    "text": "Focus: platform trial in paediatric post-cardiac arrest care/manipulation",
+    "crumbs": [
+      "Home",
+      "Meetings",
+      "2023-11-08"
+    ]
   },
   {
     "objectID": "meetings/2023-11-08.html#acronyms",
     "href": "meetings/2023-11-08.html#acronyms",
     "title": "2023-11-08",
     "section": "Acronyms",
-    "text": "Acronyms\n\nOHCA: out-of-hospital cardiac arrest\nIHCA: in-hospital cardiac arrest\nMAP: mean arterial pressure\nBP: blood pressure"
+    "text": "Acronyms\n\nOHCA: out-of-hospital cardiac arrest\nIHCA: in-hospital cardiac arrest\nMAP: mean arterial pressure\nBP: blood pressure",
+    "crumbs": [
+      "Home",
+      "Meetings",
+      "2023-11-08"
+    ]
   },
   {
     "objectID": "meetings/2023-11-08.html#blood-pressure-domain",
     "href": "meetings/2023-11-08.html#blood-pressure-domain",
     "title": "2023-11-08",
     "section": "Blood pressure domain",
-    "text": "Blood pressure domain\n\nintervention: intravenous titrate pressors to achieve target MAP measured by arterial line for up to 72 hours? 5th - 25th percentile MAP for age, titrated to achieve BP following protocol based on cerebral autoregulation model\n\n\n\nrecommended versus personalised target (auto-regulation)\nrequire arterial line (60% have at time of arrest?)\nduration of arrest?\ntime since arrest? 12 hours too long?\nwhat heart needs and what brain needs may be different, may have harm on one but benefit on other\ntitrate therapy\nbe overly inclusive then take subset\nnon-invasive blood pressure monitoring\ncan record and store continuous blood line data in high frequency at Westmead, but not generally available. Continuous waveform ABP tracings, substudy.\nburden of hyportension, better than single blood pressure points over time\nhow to personalise the blood pressure target?\n\ncerebral auto-regulation, S-shape curve, use combo of brain tissue oxygenation and arterial blood pressure to compute how narrow the flat portion of curve is, and where from right/left perspective. Middle of plateau about 75th percentile for age…\nchallenge to do this dynamically is need more data to determine curve, minimum 4 hours of data to get initial curve, more data, better curve. Have used in traumatic brain injury trial. Re-evaluate blood pressure goal every 4 hours, add more data into the curve. Safety factors baked in. Re-evaluate blood pressure and revise target every 4-6 hours.\nalternatively, do high low group: 10th percentile vs 75th percentile\nstratify patients on analysis end\ndo calculations on bed-side laptop\nmay need cluster randomisation from an education/implementation perspective\n\nmay have trouble differentiating what is due to intervention and what is due to differences across centres.\n\n\ncurrent recommendations? 5th-25th centile?\nbenefit dynamic individualised target rather than static target, better or worse?\n\ndose response?\n\nhow long to maintain the intervention, target blood pressure for? Generally 72 hours, is that too long? Reasonable start point. Do PCAC for 96 hours.Do collect data up to 96 hours in REDCap (the registry?).\nthink about safety factors if shooting for higher blood pressure…\n\nmyocardial dysfunction\nprevent potential harm trying to balance cardio-pulmonary and brain\ndon’t want treating clinicians deviating from the protocol due to perceived risks\n\ninclude post-operative kids or exclude them\nstratify by severity of injury, duration/location of arrest?\n\nWhy stratify? Expect different outcomes? Or intervene differently?\n\nexclude non-ECMO?\nthere’s talk of a registry, so trial utilises existing registry?\n\nOnly include kids who have potential to benefit (exclude unrecoverable).\nPICAC study? 6 hours, transport time puts in 7-8 hour window\nPAEDI-RESCUE study?"
+    "text": "Blood pressure domain\n\nintervention: intravenous titrate pressors to achieve target MAP measured by arterial line for up to 72 hours? 5th - 25th percentile MAP for age, titrated to achieve BP following protocol based on cerebral autoregulation model\n\n\n\nrecommended versus personalised target (auto-regulation)\nrequire arterial line (60% have at time of arrest?)\nduration of arrest?\ntime since arrest? 12 hours too long?\nwhat heart needs and what brain needs may be different, may have harm on one but benefit on other\ntitrate therapy\nbe overly inclusive then take subset\nnon-invasive blood pressure monitoring\ncan record and store continuous blood line data in high frequency at Westmead, but not generally available. Continuous waveform ABP tracings, substudy.\nburden of hyportension, better than single blood pressure points over time\nhow to personalise the blood pressure target?\n\ncerebral auto-regulation, S-shape curve, use combo of brain tissue oxygenation and arterial blood pressure to compute how narrow the flat portion of curve is, and where from right/left perspective. Middle of plateau about 75th percentile for age…\nchallenge to do this dynamically is need more data to determine curve, minimum 4 hours of data to get initial curve, more data, better curve. Have used in traumatic brain injury trial. Re-evaluate blood pressure goal every 4 hours, add more data into the curve. Safety factors baked in. Re-evaluate blood pressure and revise target every 4-6 hours.\nalternatively, do high low group: 10th percentile vs 75th percentile\nstratify patients on analysis end\ndo calculations on bed-side laptop\nmay need cluster randomisation from an education/implementation perspective\n\nmay have trouble differentiating what is due to intervention and what is due to differences across centres.\n\n\ncurrent recommendations? 5th-25th centile?\nbenefit dynamic individualised target rather than static target, better or worse?\n\ndose response?\n\nhow long to maintain the intervention, target blood pressure for? Generally 72 hours, is that too long? Reasonable start point. Do PCAC for 96 hours.Do collect data up to 96 hours in REDCap (the registry?).\nthink about safety factors if shooting for higher blood pressure…\n\nmyocardial dysfunction\nprevent potential harm trying to balance cardio-pulmonary and brain\ndon’t want treating clinicians deviating from the protocol due to perceived risks\n\ninclude post-operative kids or exclude them\nstratify by severity of injury, duration/location of arrest?\n\nWhy stratify? Expect different outcomes? Or intervene differently?\n\nexclude non-ECMO?\nthere’s talk of a registry, so trial utilises existing registry?\n\nOnly include kids who have potential to benefit (exclude unrecoverable).\nPICAC study? 6 hours, transport time puts in 7-8 hour window\nPAEDI-RESCUE study?",
+    "crumbs": [
+      "Home",
+      "Meetings",
+      "2023-11-08"
+    ]
   },
   {
     "objectID": "meetings/2023-11-08.html#primary-outcome",
     "href": "meetings/2023-11-08.html#primary-outcome",
     "title": "2023-11-08",
     "section": "Primary outcome:",
-    "text": "Primary outcome:\n\nsurvival to hospital discharge and adequate score on paediatric cerebral palsy (PCP) scale\n\nis survival to discharge a common endpoint?\nany issues with it? Interventions alter length of stay but not survival? discharge alive earlier, but similar outcomes overall by 6 months say?\n\nbinary outcome, any power issues? Have 65 sites on registry but not all would participate in trial. 100s per group or 1000s per group?"
+    "text": "Primary outcome:\n\nsurvival to hospital discharge and adequate score on paediatric cerebral palsy (PCP) scale\n\nis survival to discharge a common endpoint?\nany issues with it? Interventions alter length of stay but not survival? discharge alive earlier, but similar outcomes overall by 6 months say?\n\nbinary outcome, any power issues? Have 65 sites on registry but not all would participate in trial. 100s per group or 1000s per group?",
+    "crumbs": [
+      "Home",
+      "Meetings",
+      "2023-11-08"
+    ]
   }
 ]
