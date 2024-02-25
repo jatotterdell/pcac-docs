@@ -8,13 +8,18 @@ date: 2023-11-14
 date-last-modified: last-modified
 ---
 
-## Why have mean arterial pressure (MAP) targets?
+## What is mean arterial pressure (MAP)?
+
+Cardiac cycle events can be divided into diastole and systole. Diastole represents ventricular filling, and systole represents ventricular contraction/ejection. The definition of mean arterial pressure (MAP) is the average arterial pressure throughout one cardiac cycle, systole, and diastole.  MAP is influenced by cardiac output and systemic vascular resistance, each of which is influenced by several variables.
+
+A common method used to estimate the MAP is the following formula: MAP = DP + 1/3(SP – DP) or MAP = DP + 1/3(PP), where DP is the diastolic blood pressure, SP is the systolic blood pressure, and PP is the pulse pressure.
+
+## Why have MAP targets?
 
 Have a look at @Lim2023. As a bit of a summary (note this is in adults):
 
 -   Brain injury accounts for two-thirds of deaths in patients resuscitated from OHCA
--   One key element of neuroprotection is optimising cerebral blood flow, which is determined by mean arterial pressure
-    (MAP) and cerebrovascular resistance
+-   One key element of neuroprotection is optimising cerebral blood flow, which is determined by MAP and cerebrovascular resistance
 -   There is limited evidence on haemodynamic management after resuscitation, and the optimal MAP is unclear.
 
 For paediatric post-cardiac arrest care (PCAC), have a look at @Topjian2019 which covers many different facets of PCAC

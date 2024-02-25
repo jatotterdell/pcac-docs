@@ -65,6 +65,10 @@ hemodynamic instability
 
 :   occurs when there's abnormal or unstable blood pressure, which can cause inadequate blood flow to organs
 
+hypertension
+
+:   high blood pressure
+
 hypotension
 
 :   decrease in systemic blood pressure below accepted low values

@@ -1,0 +1,58 @@
+---
+title: Planning Notes
+date: 2024-02-26
+date-last-modified: last-modified
+---
+
+Response to initial questions was provided on 2023-11-13. The following summarises some of these responses
+
+**Q16. Do you have any design features in mind?**
+
+- pragmatic
+- healthcare-embedded
+- adaptation: sample size
+- registry (Pedires-Q) embedded
+
+**Q20. Brief statement of the research question.**
+
+I want to know whether aiming for an personalised target MAP based on cerebral auto-regulation assessment is *better than* (alternative treatment strategy/ies) aiming for a target MAP of 5th - 25th percentile for age? [maybe consider a usual care arm, which is >5th, but not often achieved] among children who are early post cardiac arrest and who don’t have severe existing brain injury, with respect to its average effect on the (outcome/s) *survival to hospital discharge with favorable neurologic outcome (Pediatric Cerebral Performance Category of 1-3 or no change from baseline)*.
+
+**Q28. What is the broad population or condition of interest?**
+
+Cardiac arrest (in hospital and out-of-hospital), children 0-18 years old?
+
+**Q30. Location/setting?**
+
+PICU
+
+**Q35. What kind of decision do you want to inform?**
+
+To recommend strategy for a group/population
+
+**Q36. Name of drug/procedure**
+
+Titrate pressors (or give fluid/blood) to achieve a individualized MAP for up to 72hr measured by arterial line (continuous) (intravenous)
+
+**Q43. With what contingency if treatment cannot be implemented as planned?**
+
+Clinician to re-set target BP at their discretion? Eg if target not achieved despite adequate cardiac filling and NA, Adr >0.1?
+
+**Q55. What (possibly unmeasurable) outcome/ effect are you hoping to achieve with the intervention?**
+
+Long term survival with favourable neurological function
+
+**Q57. What measurable quantity do you propose to use to capture/ measure the outcome?**
+
+Pediatric Cerebral Performance Category
+
+**Q58. When do you propose to capture/ measure the endpoint?**
+
+At the time of hospital discharge or X days post-enrolment, whichever is first
+
+**Q59. How and by whom will the endpoint be captured/ measured?**
+
+Blinded clinician trained to score
+
+**Q61. Apart from the intervention/ comparator, what other factors are important drivers of the endpoint?**
+
+All other aspects of intensive care, site factors, individual factors (age, baseline severity,…)

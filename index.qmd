@@ -4,7 +4,9 @@ title: "ANZIC PCAC Trial"
 
 ## Background
 
-The project aims to conduct a trial in pediatric post-cariac arrest care (PCAC) and blood pressure (BP) management.
+The project aims to conduct a trial in pediatric post-cardiac arrest care (PCAC) and blood pressure (BP) management. Something similar to [STEPCARE](https://stepcare.org).
+
+Basic  management  for  patients  who  have  suffered  a  cardiac  arrest  and  are  admitted  to  an  ICU includes  setting  goals  for physiological  parameters such  as  sedation, temperature,  and  blood pressure. However, optimal targets are unknown.
 
 ## Population
 
@@ -16,9 +18,34 @@ The project aims to conduct a trial in pediatric post-cariac arrest care (PCAC) 
 
 Mean arterial pressure (MAP) based on cerebral auto-regulation assessment versus aiming for target MAP of 5^th^ to
 25^th^ percentile for age. Use of titrate pressors to achieve individualised MAP for up to 72 hours measured by arterial
-line.
+line (e.g. [https://doi.org/10.1097/pcc.0000000000002495](https://doi.org/10.1097/pcc.0000000000002495) or @Martin2022?).
 
 ## Primary Outcome
 
-Survival to hospital discharge with favourable neurologic outcome (Pediatric Cerebral Performance Category (PCPC) of 1-3
-or no change from baseline.
+Survival to hospital discharge (STHD) with favourable neurologic outcome (Pediatric Cerebral Performance Category (PCPC) of 1-3 or no change from baseline.
+
+::: {.callout-note}
+
+The above is a composite outcome. What's the advantage of looking at these outcomes jointly rather than independently? Expect STHD to be very common or very uncommon? Better discrimination of effect from PCPC? Which component would dominate (i.e. cause more patients to meet the outcome)? Just look at survival as primary?
+
+Are there any issues with using STHD, as opposed to something like 30-day survival? Why is this preferred? Limitations to due use of registry? What if intervention shortens hospital stay, but otherwise does not affect survival, or vice-versa? Will survival to hospital discharge look better just because patients are discharged earlier [e.g. more likely to still be alive earlier in calendar time], or look worse because they are discharged later? Unlikely to materially matter? Is STHD the standard endpoint in cardiac arrest trials? Does this correlate with longer term survival, which is ultimately of interest?
+
+In STEPCARE, the primary outcome is 6-month all-cause mortality.
+
+What does PCPC look like at baseline?
+
+:::
+
+## Effect Size
+
+From STEPCARE
+
+> Previous  RCTs  of  cardiac  arrest  in  the  intensive  care  setting  have  based  calculations  on  a  minimal  important difference corresponding to an absolute risk reduction (ARR) of up to 25%...  With  an  overall survival  of  less  than  50%  we  suggest  a  trial  should  strive  for  detecting  or  rejecting  a  5%  ARR  risk reduction (clinically highly relevant but also realistic in terms of expectations on an intervention).
+>
+> To demonstrate a relative risk of 0.91 with 90% power at a significance level of 0.05, 1638 participants are required in each group, a total of 3278 participants. The sample size calculation corresponds to a relative risk reduction (RRR) of 9.3%, and an ARR of 5.6%.  
+
+What is a realistic effect size?
+
+## Sample Size
+
+What is feasible?
