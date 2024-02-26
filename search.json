@@ -53,7 +53,7 @@
     "href": "index.html#primary-outcome",
     "title": "ANZIC PCAC Trial",
     "section": "Primary Outcome",
-    "text": "Primary Outcome\nSurvival to hospital discharge (STHD) with favourable neurologic outcome (Pediatric Cerebral Performance Category (PCPC) of 1-3 or no change from baseline.\n\n\n\n\n\n\nNote\n\n\n\nThe above is a composite outcome. What’s the advantage of looking at these outcomes jointly rather than independently? Expect STHD to be very common or very uncommon? Better discrimination of effect from PCPC? Which component would dominate (i.e. cause more patients to meet the outcome)? Just look at survival as primary?\nAre there any issues with using STHD, as opposed to something like 30-day survival? Why is this preferred? Limitations to due use of registry? What if intervention shortens hospital stay, but otherwise does not affect survival, or vice-versa? Will survival to hospital discharge look better just because patients are discharged earlier [e.g. more likely to still be alive earlier in calendar time], or look worse because they are discharged later? Unlikely to materially matter? Is STHD the standard endpoint in cardiac arrest trials? Does this correlate with longer term survival, which is ultimately of interest?\nIn STEPCARE, the primary outcome is 6-month all-cause mortality.\nWhat does PCPC look like at baseline?"
+    "text": "Primary Outcome\nSurvival to hospital discharge (STHD) with favourable neurologic outcome (Pediatric Cerebral Performance Category (PCPC) of 1-3 or no change from baseline.\n\n\n\n\n\n\nNote\n\n\n\nThe above is a composite outcome. What’s the advantage of looking at these outcomes jointly rather than independently? Expect STHD to be very common or very uncommon? Better discrimination of effect from PCPC? Which component would dominate (i.e. cause more patients to meet the outcome)? Just look at survival as primary?\nAre there any issues with using STHD, as opposed to something like 30-day survival? Why is this preferred? Limitations to due use of registry? What if intervention shortens hospital stay, but otherwise does not affect survival, or vice-versa? Will survival to hospital discharge look better just because patients are discharged earlier [e.g. more likely to still be alive earlier in calendar time], or look worse because they are discharged later? Unlikely to materially matter? Is STHD the standard endpoint in cardiac arrest trials? Does this correlate with longer term survival, which is ultimately of interest?\nIn STEPCARE, the primary outcome is 6-month all-cause mortality.\nWhat does PCPC look like at baseline?\nTopjian et al. (2019) give some advice for a core outcome set (COR) related to paediatric post-cardiac arrest patients called P-COSCA. They suggest the use of survival, PCPC as a measure of brain function, and PedsQL scales to measure quality of life impact. They suggest measurements at baseline, discharge, 30-days, 6-months, and 12-months. See also Chatterjee et al. (2021).\nRather than use a composite of survival and change in PCPC, why not just PCPC at discharge (with death scored as 6)?"
   },
   {
     "objectID": "index.html#effect-size",
@@ -68,6 +68,25 @@
     "title": "ANZIC PCAC Trial",
     "section": "Sample Size",
     "text": "Sample Size\nWhat is feasible?"
+  },
+  {
+    "objectID": "index.html#analysis",
+    "href": "index.html#analysis",
+    "title": "ANZIC PCAC Trial",
+    "section": "Analysis",
+    "text": "Analysis\nHave a look at https://www.nejm.org/doi/full/10.1056/NEJMoa1806842 which similarly considered survival to 30-days and survival to discharge along with ordinal outcomes (also https://ccforum.biomedcentral.com/counter/pdf/10.1186/cc10240.pdf).\nWhat about other methods for joint modelling of survival and funcitonal decline (e.g. https://www.dovepress.com/comparing-methods-to-combine-functional-loss-and-mortality-in-clinical-peer-reviewed-fulltext-article-CLEP?"
+  },
+  {
+    "objectID": "notes/pcpc.html",
+    "href": "notes/pcpc.html",
+    "title": "Pediatric Cerebral Performance Category Scale",
+    "section": "",
+    "text": "The paediatric cerebral performance category (PCPC) scale appears to come from Fiser (1992). Table 1 of Fiser (1992) reports the PCPC as follows:\n\n\n\n\n\n\n\n\nScore\nCategory\nDescription\n\n\n\n\n1\nNormal\nNormal; at age-appropriate level; school-age child attending regular school classroom\n\n\n2\nMild disability\nConcious, alert, and able to interact at age-appropriate level; school-age child attending regular school classroom but grade perhaps not appropriate for age; possibility of mild neuro-logic deficit\n\n\n3\nModerate disability\nConcious; sufficient cerebral function for age-appropriate independent activities of daily life; school-age child attending special education classroom and/or learning deficit present\n\n\n4\nSevere disability\nConcious; dependent on others for daily support because of impaired brain function\n\n\n5\nComa or vegetative state\nAny degree of coma without the presence of all brain death criteria; unawareness, even if awake in appearance, without interaction with environment; cerebral unresponsiveness and no evidence of cortex function (not aroused by verbal stimuli); possibility of some reflexive response, spontaneous eye-opening, and sleep-wake cycles\n\n\n6\nBrain death\nApnea, areflexia, and/or electroencephalographic silence\n\n\n\nSo the PCPC is a Likert item with 6 levels. The author states\n\nIn this study it has been demonstrated that PCPC [is] reliable and valid for the measurement of short-term morbidity in children after paediatric intensive care.\n\nIt looks as though some authors also include death along with brain death as a score of 6.\nIt may be that this ordinal outcome is sufficient as a primary outcome, rather than the composite of “survival to discharge” and “small change in PCPC”. Anyone with a score less than 6 has survived to the given day, and then the remaining scores reflect cognitive function. How long is the usual length of stay? Likely distribution of PCPC?\nPCPC at:\n\nadmission\nPICU discharge\nhospital discharge\n12 weeks?\n\n\n\n\n\nReferences\n\nFiser, Debra Henry. 1992. “Assessing the Outcome of Pediatric Intensive Care.” The Journal of Pediatrics 121 (1): 68–74. https://doi.org/10.1016/s0022-3476(05)82544-2.",
+    "crumbs": [
+      "Home",
+      "Notes",
+      "Pediatric Cerebral Performance Category Scale"
+    ]
   },
   {
     "objectID": "notes/map.html",

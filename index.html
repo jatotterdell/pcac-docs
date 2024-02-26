@@ -180,6 +180,12 @@ div.csl-indent {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./notes/pcpc.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Pediatric Cerebral Performance Category Scale</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./notes/planning.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Planning Notes</span></a>
   </div>
@@ -202,6 +208,7 @@ div.csl-indent {
   <li><a href="#primary-outcome" id="toc-primary-outcome" class="nav-link" data-scroll-target="#primary-outcome">Primary Outcome</a></li>
   <li><a href="#effect-size" id="toc-effect-size" class="nav-link" data-scroll-target="#effect-size">Effect Size</a></li>
   <li><a href="#sample-size" id="toc-sample-size" class="nav-link" data-scroll-target="#sample-size">Sample Size</a></li>
+  <li><a href="#analysis" id="toc-analysis" class="nav-link" data-scroll-target="#analysis">Analysis</a></li>
   </ul>
 </nav>
     </div>
@@ -261,6 +268,8 @@ Note
 <p>Are there any issues with using STHD, as opposed to something like 30-day survival? Why is this preferred? Limitations to due use of registry? What if intervention shortens hospital stay, but otherwise does not affect survival, or vice-versa? Will survival to hospital discharge look better just because patients are discharged earlier [e.g.&nbsp;more likely to still be alive earlier in calendar time], or look worse because they are discharged later? Unlikely to materially matter? Is STHD the standard endpoint in cardiac arrest trials? Does this correlate with longer term survival, which is ultimately of interest?</p>
 <p>In STEPCARE, the primary outcome is 6-month all-cause mortality.</p>
 <p>What does PCPC look like at baseline?</p>
+<p><span class="citation" data-cites="Topjian2019">Topjian et al. (<a href="#ref-Topjian2019" role="doc-biblioref">2019</a>)</span> give some advice for a core outcome set (COR) related to paediatric post-cardiac arrest patients called P-COSCA. They suggest the use of survival, PCPC as a measure of brain function, and PedsQL scales to measure quality of life impact. They suggest measurements at baseline, discharge, 30-days, 6-months, and 12-months. See also <span class="citation" data-cites="Chatterjee2021">Chatterjee et al. (<a href="#ref-Chatterjee2021" role="doc-biblioref">2021</a>)</span>.</p>
+<p>Rather than use a composite of survival and change in PCPC, why not just PCPC at discharge (with death scored as 6)?</p>
 </div>
 </div>
 </section>
@@ -276,14 +285,25 @@ Note
 <section id="sample-size" class="level2">
 <h2 class="anchored" data-anchor-id="sample-size">Sample Size</h2>
 <p>What is feasible?</p>
+</section>
+<section id="analysis" class="level2">
+<h2 class="anchored" data-anchor-id="analysis">Analysis</h2>
+<p>Have a look at <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa1806842">https://www.nejm.org/doi/full/10.1056/NEJMoa1806842</a> which similarly considered survival to 30-days and survival to discharge along with ordinal outcomes (also <a href="https://ccforum.biomedcentral.com/counter/pdf/10.1186/cc10240.pdf">https://ccforum.biomedcentral.com/counter/pdf/10.1186/cc10240.pdf</a>).</p>
+<p>What about other methods for joint modelling of survival and funcitonal decline (e.g.&nbsp;<a href="https://www.dovepress.com/comparing-methods-to-combine-functional-loss-and-mortality-in-clinical-peer-reviewed-fulltext-article-CLEP">https://www.dovepress.com/comparing-methods-to-combine-functional-loss-and-mortality-in-clinical-peer-reviewed-fulltext-article-CLEP</a>?</p>
 
 
 
 </section>
 
 <div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-Chatterjee2021" class="csl-entry" role="listitem">
+Chatterjee, Debnath, Nicholas Houska, Cindy Barrett, and Richard J. Ing. 2021. <span>“Standardizing Outcomes for Survivors of Pediatric Cardiac Arrests.”</span> <em>Journal of Cardiothoracic and Vascular Anesthesia</em> 35 (7): 1927–29. <a href="https://doi.org/10.1053/j.jvca.2021.01.048">https://doi.org/10.1053/j.jvca.2021.01.048</a>.
+</div>
 <div id="ref-Martin2022" class="csl-entry" role="listitem">
 Martin, Blake, Peter E. DeWitt, David Albers, and Tellen D. Bennett. 2022. <span>“Development of a Pediatric Blood Pressure Percentile Tool for Clinical Decision Support.”</span> <em>JAMA Network Open</em> 5 (10): e2236918. <a href="https://doi.org/10.1001/jamanetworkopen.2022.36918">https://doi.org/10.1001/jamanetworkopen.2022.36918</a>.
+</div>
+<div id="ref-Topjian2019" class="csl-entry" role="listitem">
+Topjian, Alexis A., Allan de Caen, Mark S. Wainwright, Benjamin S. Abella, Nicholas S. Abend, Dianne L. Atkins, Melania M. Bembea, et al. 2019. <span>“Pediatric Post<span></span>cardiac Arrest Care: A Scientific Statement from the American Heart Association.”</span> <em>Circulation</em> 140 (6). <a href="https://doi.org/10.1161/cir.0000000000000697">https://doi.org/10.1161/cir.0000000000000697</a>.
 </div>
 </div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
