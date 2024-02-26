@@ -29,6 +29,6 @@ format:
     css: styles.css
     toc: true
     grid:
-      sidebar-width: 20%
+      sidebar-width: 25%
 
 bibliography: assets/refs.bib
