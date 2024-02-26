@@ -34,7 +34,12 @@ In STEPCARE, the primary outcome is 6-month all-cause mortality.
 
 What does PCPC look like at baseline?
 
+@Topjian2019 give some advice for a core outcome set (COR) related to paediatric post-cardiac arrest patients called P-COSCA. They suggest the use of survival, PCPC as a measure of brain function, and PedsQL scales to measure quality of life impact. They suggest measurements at baseline, discharge, 30-days, 6-months, and 12-months.
+
+Rather than use a composite of survival and change in PCPC, why not just PCPC at discharge (with death scored as 6)?
+
 :::
+
 
 ## Effect Size
 
@@ -49,3 +54,9 @@ What is a realistic effect size?
 ## Sample Size
 
 What is feasible?
+
+## Analysis
+
+Have a look at [https://www.nejm.org/doi/full/10.1056/NEJMoa1806842](https://www.nejm.org/doi/full/10.1056/NEJMoa1806842) which similarly considered survival to 30-days and survival to discharge along with ordinal outcomes (also [https://ccforum.biomedcentral.com/counter/pdf/10.1186/cc10240.pdf](https://ccforum.biomedcentral.com/counter/pdf/10.1186/cc10240.pdf)). 
+
+What about other methods for joint modelling of survival and funcitonal decline (e.g. [https://www.dovepress.com/comparing-methods-to-combine-functional-loss-and-mortality-in-clinical-peer-reviewed-fulltext-article-CLEP](https://www.dovepress.com/comparing-methods-to-combine-functional-loss-and-mortality-in-clinical-peer-reviewed-fulltext-article-CLEP)?

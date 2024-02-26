@@ -1,0 +1,36 @@
+---
+title: Pediatric Cerebral Performance Category Scale
+description: |
+  The proposed primary outcome consists, in part, of the Pediatric Cerebral Performance Category (PCPC) scale. What is this scale and are there any data pertaining to it's distribution?
+date: 2024-02-26
+date-last-modified: last-modified
+---
+
+The paediatric cerebral performance category (PCPC) scale appears to come from @Fiser1992. Table 1 of @Fiser1992 reports the PCPC as follows:
+
+| Score | Category                 | Description                                                                                                                                                                                                                                                                                                                               |
+|---------|---------|------------------------------------------------------|
+| 1     | Normal                   | Normal; at age-appropriate level; school-age child attending regular school classroom                                                                                                                                                                                                                                                     |
+| 2     | Mild disability          | Concious, alert, and able to interact at age-appropriate level; school-age child attending regular school classroom but grade perhaps not appropriate for age; possibility of mild neuro-logic deficit                                                                                                                                    |
+| 3     | Moderate disability      | Concious; sufficient cerebral function for age-appropriate independent activities of daily life; school-age child attending special education classroom and/or learning deficit present                                                                                                                                                   |
+| 4     | Severe disability        | Concious; dependent on others for daily support because of impaired brain function                                                                                                                                                                                                                                                        |
+| 5     | Coma or vegetative state | Any degree of coma without the presence of all brain death criteria; unawareness, even if awake in appearance, without interaction with environment; cerebral unresponsiveness and no evidence of cortex function (not aroused by verbal stimuli); possibility of some reflexive response, spontaneous eye-opening, and sleep-wake cycles |
+| 6     | Brain death              | Apnea, areflexia, and/or electroencephalographic silence                                                                                                                                                                                                                                                                                  |
+
+So the PCPC is a Likert item with 6 levels. The author states
+
+> In this study it has been demonstrated that PCPC \[is\] reliable and valid for the measurement of short-term morbidity in children after paediatric intensive care.
+
+It looks as though some authors also include *death* along with *brain death* as a score of 6.
+
+It may be that this ordinal outcome is sufficient as a primary outcome, rather than the composite of "survival to discharge" and "small change in PCPC". Anyone with a score less than 6 has survived to the given day, and then the remaining scores reflect cognitive function. How long is the usual length of stay? Likely distribution of PCPC?
+
+PCPC at:
+
+-   admission
+
+-   PICU discharge
+
+-   hospital discharge
+
+-   12 weeks?

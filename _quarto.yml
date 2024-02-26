@@ -28,5 +28,7 @@ format:
     mainfont: "Atkinson Hyperlegible"
     css: styles.css
     toc: true
+    grid:
+      sidebar-width: 20%
 
 bibliography: assets/refs.bib
