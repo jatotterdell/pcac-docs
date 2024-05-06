@@ -4,7 +4,6 @@ project:
 website:
   title: "ANZIC PCAC Trial"
   description: "Homepage for trial documents."
-  page-navigation: true
   navbar:
     left:
       - href: index.qmd
