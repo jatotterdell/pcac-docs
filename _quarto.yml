@@ -21,6 +21,7 @@ website:
     contents:
       - auto: meetings
       - auto: notes
+      - auto: references
 
 format:
   html:
@@ -31,4 +32,7 @@ format:
     grid:
       sidebar-width: 25%
 
+date-modified: last-modified
+language:
+  title-block-published: "Created"
 bibliography: assets/refs.bib
