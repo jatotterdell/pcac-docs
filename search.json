@@ -1,24 +1,147 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "references/ushpol2024.html",
+    "href": "references/ushpol2024.html",
+    "title": "Ushpol 2024",
     "section": "",
-    "text": "The aim is to conduct a trial similar to STEPCARE trial but in the context of paediatrics. This site contains notes and documentation related to the planned trial.\nThere is a registry, PediRESQ which has detailed observational data on pediatric cardiac arrests."
+    "text": "This observational study analysed data from the Pediatric Resuscitation Quality Collaborative (pediRES-Q). Children &lt; 18 years who achieved ROSC following index in-hospital or out-of-hospital cardiac arrest and survived at least 6 hours were included. Lowest documented MAP within the first 6 hours of ROSC was percentile adjusted for age and categorized into six groups. Primary outcome was favorable neurologic status at hospital discharge, defined as PCPC score 1, 2, or no change from pre-arrest baseline. Multivariable logistic regression was performed to analyze the association of MAP group with favorable outcome.\n\n\n\nCompared with patients in Group I (&lt;5%ile), Groups II, III, and IV had higher odds of favorable outcome (aOR, 1.84 [95% CI, 1.24, 2.73]; 2.20 [95% CI, 1.32, 3.68]; 1.90 [95% CI, 1.12, 3.25]). There was no association between Groups V or VI and favorable outcome (aOR, 1.44 [95% CI, 0.75, 2.80]; 1.11 [95% CI, 0.47, 2.59]).\n\n\n\nIn the first 6-hours post-ROSC, a lowest documented MAP between the 5th-74th percentile for age was associated with favorable neurologic outcome compared to MAP &lt;5th percentile for age.",
+    "crumbs": [
+      "Home",
+      "References",
+      "Ushpol 2024"
+    ]
   },
   {
-    "objectID": "about.html#acronyms",
-    "href": "about.html#acronyms",
-    "title": "About",
+    "objectID": "references/ushpol2024.html#abstract",
+    "href": "references/ushpol2024.html#abstract",
+    "title": "Ushpol 2024",
+    "section": "",
+    "text": "This observational study analysed data from the Pediatric Resuscitation Quality Collaborative (pediRES-Q). Children &lt; 18 years who achieved ROSC following index in-hospital or out-of-hospital cardiac arrest and survived at least 6 hours were included. Lowest documented MAP within the first 6 hours of ROSC was percentile adjusted for age and categorized into six groups. Primary outcome was favorable neurologic status at hospital discharge, defined as PCPC score 1, 2, or no change from pre-arrest baseline. Multivariable logistic regression was performed to analyze the association of MAP group with favorable outcome.\n\n\n\nCompared with patients in Group I (&lt;5%ile), Groups II, III, and IV had higher odds of favorable outcome (aOR, 1.84 [95% CI, 1.24, 2.73]; 2.20 [95% CI, 1.32, 3.68]; 1.90 [95% CI, 1.12, 3.25]). There was no association between Groups V or VI and favorable outcome (aOR, 1.44 [95% CI, 0.75, 2.80]; 1.11 [95% CI, 0.47, 2.59]).\n\n\n\nIn the first 6-hours post-ROSC, a lowest documented MAP between the 5th-74th percentile for age was associated with favorable neurologic outcome compared to MAP &lt;5th percentile for age.",
+    "crumbs": [
+      "Home",
+      "References",
+      "Ushpol 2024"
+    ]
+  },
+  {
+    "objectID": "references/ushpol2024.html#comments",
+    "href": "references/ushpol2024.html#comments",
+    "title": "Ushpol 2024",
+    "section": "Comments",
+    "text": "Comments\nWhy?…\nThe American Heart Association’s (AHA) Pediatric Advanced Life Support guidelines recommend hemodynamic optimization after return of spontaneous circulation (ROSC), using intravenous fluids, inotropes, and/or vasopressors to achieve a minimum blood pressure (BP) greater than the 5th percentile for age. The literature that supports this recommendation almost exclusively uses SBP data and classifies patients as hypotensive or nonhypotensive, then compares outcomes. It might be more physiologically appropriate to use mean arterial pressure (MAP), rather than SBP, considering MAP’s critical importance in maintaining cerebral blood flow. Using the pediRES-Q quality improvement database we aimed to describe the association between MAP, during the first 6 hours after ROSC, and neurologic outcome at hospital discharge after pediatric cardiac arrest in a large pediatric cohort. Methods\nMAP is the primary exposure. In particular, the lowest documented MAP during the 0-6 hour interval post-ROSC. MAP was percentile adjusted for age based on normative data and categorised into six groups. What is the meaning of this MAP? Is it just an observed attribute of the patient, or is it targeted, e.g. intervene on patient to maintain MAP of a certain level?\n\n\n\n\n\n\nMAP percentile adjusted for age\n\n\n\n\n\nWhat does “MAP percentile adjusted for age” mean? They cite Roberts, Yanay, and Barry (2020) which reports age-specific quantiles of measured MAP in children in a hospital setting.\nThey define oMAP to refer to MAP generated by oscillometric device, and pMAP to refer to MAP predicted by linear regression models from healthy children (based on blood pressure measurements?), and MAP refers to the concept noting that oMAP and pMAP are not interchangeable.\nThey developed oMAP distribution curves using restricted cubic splines with 5 degrees of freedom. They limited the dataset to equal number of patients from each of: ICUs, ED, and general inpatient wards. They compared these to pMAP norms.\n\n\n\nRoberts 2020, Figure 1.\n\n\n\n\n\nRoberts 2020, Table 2.\n\n\nSo, by MAP percentile adjusted for age, this means that the reported MAP value is compared to the appropriate age percentiles, and the percentile in which the value falls is then used.\n\n\n\nThe primary outcome was survival with favorable neurologic outcome. Neurologic outcome was evaluated via the PCPC score. Favourable outcome was defined as a PCPC of 1 or 2 at hospital discharge or no change in PCPC score from pre-arrest baseline. Unfavourable outcome was defined as a score of 3,4,5, or 6 associated with an increase in PCPC of at least 1 level from pre-arrest baseline.\n\n\n\n\n\n\nCaution\n\n\n\nWhy need the change from baseline? I assume this is because some children will start at PCPC &gt; 2 and not be expected to improve beyond their starting score (e.g. if have severe disability (PCPC = 4) would not expect ability to improve to any PCPC &lt; 4). This means distribution of follow-up scores may be very different conditional on baseline score. Could we instead, just condition on baseline score? Might need to be very flexible in how that is done, as distribution may not just shift (ala proportional odds), but change completely. Similarly, why restrict to binary instead of consideration for entire scale?\n\n\n\n\n\n\n\n\nPCPC scores\n\n\n\n\n\nFrom the supplementary materials, here is a summary table of the PCPC scores before arrest…\n\n\n\n\n\n\n\n\n\nPCPC before cardiac arrest\nAll patients(n=787)\nFavourable outcome(n=424)\nPoor outcome(n=363)\n\n\n\n\n1\n449\n253 (66)\n196 (64)\n\n\n2\n93\n47 (12)\n46 (15)\n\n\n3\n61\n35 (9)\n26 (8)\n\n\n4\n77\n41 (11)\n35 (11)\n\n\n5\n8\n4 (1)\n4 (1)\n\n\n6\n1\n1 (0)\n1 (0)\n\n\nMissing\n98 (12%)\n43 (10%)\n55 (15%)\n\n\n\nand scores at discharge\n\n\n\n\n\n\n\n\n\nPCPC at discharge\nAll patients(n=787)\nFavourable outcome(n=424)\nPoor outcome(n=363)\n\n\n\n\n1\n253 (32)\n253 (60)\n0 (0)\n\n\n2\n105 (13)\n105 (25)\n0 (0)\n\n\n3\n52 (7)\n31 (7)\n21 (6)\n\n\n4\n53 (7)\n34 (8)\n19 (5)\n\n\n5\n3 (0)\n1 (0)\n2 (1)\n\n\n6\n321 (41)\n0 (0)\n321 (88)\n\n\n\n\n\n\nFrom their logistic regression model, they produced the adjusted odds ratios in reference to patients who has MAP &lt;5 percentile as in Figure 1.\n\n\n\n\n\n\nFigure 1: Ushdal, Figure 2.\n\n\n\nThey conclude,\n\nAbove the 75th percentile, the probability of favorable outcome declined. This finding is relevant because current clinical practice is focused on avoiding hypotension and few clinicians would consider blood pressure above the 75th percentile post-ROSC a cause for concern or intervention. In fact, there is limited evidence indicating a connection between high MAP/hypertension and poor outcomes, so the finding that the “optimal” MAP range concludes/terminates at the 75th percentile is intriguing.",
+    "crumbs": [
+      "Home",
+      "References",
+      "Ushpol 2024"
+    ]
+  },
+  {
+    "objectID": "meetings/2023-11-08.html",
+    "href": "meetings/2023-11-08.html",
+    "title": "2023-11-08",
+    "section": "",
+    "text": "Focus: platform trial in paediatric post-cardiac arrest care/manipulation",
+    "crumbs": [
+      "Home",
+      "Meetings",
+      "2023-11-08"
+    ]
+  },
+  {
+    "objectID": "meetings/2023-11-08.html#acronyms",
+    "href": "meetings/2023-11-08.html#acronyms",
+    "title": "2023-11-08",
     "section": "Acronyms",
-    "text": "Acronyms\n\nABG\n\narterial blood gas test\n\nANZICS\n\nAustralian and New Zealand Intensive Care Society\n\nBP\n\nblood pressure\n\nCICU\n\nchildren’s intensive care unit\n\nCPR\n\ncardiopulmonary resuscitation\n\nECOM\n\nextracorporeal membrane oxygenation\n\nIHCA\n\nin-hospital cardiac arrest\n\nMAP\n\nmean arterial blood pressure\n\nOHCA\n\nout-of-hospital cardiac arrest\n\nPaO2\n\npartial pressure of oxygen in the arterial blood\n\nPCAC\n\npost–cardiac arrest care\n\nROSC\n\nreturn of spontaneous circulation, defined as return of a perfusing heart rhythm accompanied by the presence of a palpable central pulse"
+    "text": "Acronyms\n\nOHCA: out-of-hospital cardiac arrest\nIHCA: in-hospital cardiac arrest\nMAP: mean arterial pressure\nBP: blood pressure",
+    "crumbs": [
+      "Home",
+      "Meetings",
+      "2023-11-08"
+    ]
   },
   {
-    "objectID": "about.html#terms",
-    "href": "about.html#terms",
-    "title": "About",
-    "section": "Terms",
-    "text": "Terms\n\nhemodynamic instability\n\noccurs when there’s abnormal or unstable blood pressure, which can cause inadequate blood flow to organs\n\nhypertension\n\nhigh blood pressure\n\nhypotension\n\ndecrease in systemic blood pressure below accepted low values"
+    "objectID": "meetings/2023-11-08.html#blood-pressure-domain",
+    "href": "meetings/2023-11-08.html#blood-pressure-domain",
+    "title": "2023-11-08",
+    "section": "Blood pressure domain",
+    "text": "Blood pressure domain\n\nintervention: intravenous titrate pressors to achieve target MAP measured by arterial line for up to 72 hours? 5th - 25th percentile MAP for age, titrated to achieve BP following protocol based on cerebral autoregulation model\n\n\n\nrecommended versus personalised target (auto-regulation)\nrequire arterial line (60% have at time of arrest?)\nduration of arrest?\ntime since arrest? 12 hours too long?\nwhat heart needs and what brain needs may be different, may have harm on one but benefit on other\ntitrate therapy\nbe overly inclusive then take subset\nnon-invasive blood pressure monitoring\ncan record and store continuous blood line data in high frequency at Westmead, but not generally available. Continuous waveform ABP tracings, substudy.\nburden of hyportension, better than single blood pressure points over time\nhow to personalise the blood pressure target?\n\ncerebral auto-regulation, S-shape curve, use combo of brain tissue oxygenation and arterial blood pressure to compute how narrow the flat portion of curve is, and where from right/left perspective. Middle of plateau about 75th percentile for age…\nchallenge to do this dynamically is need more data to determine curve, minimum 4 hours of data to get initial curve, more data, better curve. Have used in traumatic brain injury trial. Re-evaluate blood pressure goal every 4 hours, add more data into the curve. Safety factors baked in. Re-evaluate blood pressure and revise target every 4-6 hours.\nalternatively, do high low group: 10th percentile vs 75th percentile\nstratify patients on analysis end\ndo calculations on bed-side laptop\nmay need cluster randomisation from an education/implementation perspective\n\nmay have trouble differentiating what is due to intervention and what is due to differences across centres.\n\n\ncurrent recommendations? 5th-25th centile?\nbenefit dynamic individualised target rather than static target, better or worse?\n\ndose response?\n\nhow long to maintain the intervention, target blood pressure for? Generally 72 hours, is that too long? Reasonable start point. Do PCAC for 96 hours.Do collect data up to 96 hours in REDCap (the registry?).\nthink about safety factors if shooting for higher blood pressure…\n\nmyocardial dysfunction\nprevent potential harm trying to balance cardio-pulmonary and brain\ndon’t want treating clinicians deviating from the protocol due to perceived risks\n\ninclude post-operative kids or exclude them\nstratify by severity of injury, duration/location of arrest?\n\nWhy stratify? Expect different outcomes? Or intervene differently?\n\nexclude non-ECMO?\nthere’s talk of a registry, so trial utilises existing registry?\n\nOnly include kids who have potential to benefit (exclude unrecoverable).\nPICAC study? 6 hours, transport time puts in 7-8 hour window\nPAEDI-RESCUE study?",
+    "crumbs": [
+      "Home",
+      "Meetings",
+      "2023-11-08"
+    ]
+  },
+  {
+    "objectID": "meetings/2023-11-08.html#primary-outcome",
+    "href": "meetings/2023-11-08.html#primary-outcome",
+    "title": "2023-11-08",
+    "section": "Primary outcome:",
+    "text": "Primary outcome:\n\nsurvival to hospital discharge and adequate score on paediatric cerebral palsy (PCP) scale\n\nis survival to discharge a common endpoint?\nany issues with it? Interventions alter length of stay but not survival? discharge alive earlier, but similar outcomes overall by 6 months say?\n\nbinary outcome, any power issues? Have 65 sites on registry but not all would participate in trial. 100s per group or 1000s per group?",
+    "crumbs": [
+      "Home",
+      "Meetings",
+      "2023-11-08"
+    ]
+  },
+  {
+    "objectID": "notes/planning.html",
+    "href": "notes/planning.html",
+    "title": "Planning Notes",
+    "section": "",
+    "text": "Response to initial questions was provided on 2023-11-13. The following summarises some of these responses\nQ16. Do you have any design features in mind?\n\npragmatic\nhealthcare-embedded\nadaptation: sample size\nregistry (Pedires-Q) embedded\n\nQ20. Brief statement of the research question.\nI want to know whether aiming for an personalised target MAP based on cerebral auto-regulation assessment is better than (alternative treatment strategy/ies) aiming for a target MAP of 5th - 25th percentile for age? [maybe consider a usual care arm, which is &gt;5th, but not often achieved] among children who are early post cardiac arrest and who don’t have severe existing brain injury, with respect to its average effect on the (outcome/s) survival to hospital discharge with favorable neurologic outcome (Pediatric Cerebral Performance Category of 1-3 or no change from baseline).\nQ28. What is the broad population or condition of interest?\nCardiac arrest (in hospital and out-of-hospital), children 0-18 years old?\nQ30. Location/setting?\nPICU\nQ35. What kind of decision do you want to inform?\nTo recommend strategy for a group/population\nQ36. Name of drug/procedure\nTitrate pressors (or give fluid/blood) to achieve a individualized MAP for up to 72hr measured by arterial line (continuous) (intravenous)\nQ43. With what contingency if treatment cannot be implemented as planned?\nClinician to re-set target BP at their discretion? Eg if target not achieved despite adequate cardiac filling and NA, Adr &gt;0.1?\nQ55. What (possibly unmeasurable) outcome/ effect are you hoping to achieve with the intervention?\nLong term survival with favourable neurological function\nQ57. What measurable quantity do you propose to use to capture/ measure the outcome?\nPediatric Cerebral Performance Category\nQ58. When do you propose to capture/ measure the endpoint?\nAt the time of hospital discharge or X days post-enrolment, whichever is first\nQ59. How and by whom will the endpoint be captured/ measured?\nBlinded clinician trained to score\nQ61. Apart from the intervention/ comparator, what other factors are important drivers of the endpoint?\nAll other aspects of intensive care, site factors, individual factors (age, baseline severity,…)",
+    "crumbs": [
+      "Home",
+      "Notes",
+      "Planning Notes"
+    ]
+  },
+  {
+    "objectID": "notes/map.html",
+    "href": "notes/map.html",
+    "title": "Mean Arterial Pressure Targets",
+    "section": "",
+    "text": "Cardiac cycle events can be divided into diastole and systole. Diastole represents ventricular filling, and systole represents ventricular contraction/ejection. The definition of mean arterial pressure (MAP) is the average arterial pressure throughout one cardiac cycle, systole, and diastole. MAP is influenced by cardiac output and systemic vascular resistance, each of which is influenced by several variables.\nA common method used to estimate the MAP is the following formula: MAP = DP + 1/3(SP – DP) or MAP = DP + 1/3(PP), where DP is the diastolic blood pressure, SP is the systolic blood pressure, and PP is the pulse pressure.",
+    "crumbs": [
+      "Home",
+      "Notes",
+      "Mean Arterial Pressure Targets"
+    ]
+  },
+  {
+    "objectID": "notes/map.html#what-is-mean-arterial-pressure-map",
+    "href": "notes/map.html#what-is-mean-arterial-pressure-map",
+    "title": "Mean Arterial Pressure Targets",
+    "section": "",
+    "text": "Cardiac cycle events can be divided into diastole and systole. Diastole represents ventricular filling, and systole represents ventricular contraction/ejection. The definition of mean arterial pressure (MAP) is the average arterial pressure throughout one cardiac cycle, systole, and diastole. MAP is influenced by cardiac output and systemic vascular resistance, each of which is influenced by several variables.\nA common method used to estimate the MAP is the following formula: MAP = DP + 1/3(SP – DP) or MAP = DP + 1/3(PP), where DP is the diastolic blood pressure, SP is the systolic blood pressure, and PP is the pulse pressure.",
+    "crumbs": [
+      "Home",
+      "Notes",
+      "Mean Arterial Pressure Targets"
+    ]
+  },
+  {
+    "objectID": "notes/map.html#why-have-map-targets",
+    "href": "notes/map.html#why-have-map-targets",
+    "title": "Mean Arterial Pressure Targets",
+    "section": "Why have MAP targets?",
+    "text": "Why have MAP targets?\nHave a look at Lim et al. (2023). As a bit of a summary (note this is in adults):\n\nBrain injury accounts for two-thirds of deaths in patients resuscitated from OHCA\nOne key element of neuroprotection is optimising cerebral blood flow, which is determined by MAP and cerebrovascular resistance\nThere is limited evidence on haemodynamic management after resuscitation, and the optimal MAP is unclear.\n\nFor paediatric post-cardiac arrest care (PCAC), have a look at Topjian et al. (2019) which covers many different facets of PCAC care. Focus of this trial is blood pressure management:\n\nhemodynamic instability after ROSC is common\nearly hypotension after pediatric cardiac arrest is associated with lower survival to hospital discharge\nwhen post–cardiac arrest hypotension is present, it is not clear whether increasing the blood pressure through administration of fluids and inotropes/vasopressors can mitigate harm.\n\nFor hemodynamic monitoring, the checklist is:\n\nset specific goals\nuse cardiac telemetry\nmonitor arterial blood pressure\nuse parenteral fluid bolus with or without inotropes or vasopressors to maintain a systolic blood pressure greater than the fifth percentile for age and sex",
+    "crumbs": [
+      "Home",
+      "Notes",
+      "Mean Arterial Pressure Targets"
+    ]
+  },
+  {
+    "objectID": "notes/pcpc.html",
+    "href": "notes/pcpc.html",
+    "title": "Pediatric Cerebral Performance Category Scale",
+    "section": "",
+    "text": "The paediatric cerebral performance category (PCPC) scale appears to come from Fiser (1992). Table 1 of Fiser (1992) reports the PCPC as follows:\n\n\n\n\n\n\n\n\nScore\nCategory\nDescription\n\n\n\n\n1\nNormal\nNormal; at age-appropriate level; school-age child attending regular school classroom\n\n\n2\nMild disability\nConcious, alert, and able to interact at age-appropriate level; school-age child attending regular school classroom but grade perhaps not appropriate for age; possibility of mild neuro-logic deficit\n\n\n3\nModerate disability\nConcious; sufficient cerebral function for age-appropriate independent activities of daily life; school-age child attending special education classroom and/or learning deficit present\n\n\n4\nSevere disability\nConcious; dependent on others for daily support because of impaired brain function\n\n\n5\nComa or vegetative state\nAny degree of coma without the presence of all brain death criteria; unawareness, even if awake in appearance, without interaction with environment; cerebral unresponsiveness and no evidence of cortex function (not aroused by verbal stimuli); possibility of some reflexive response, spontaneous eye-opening, and sleep-wake cycles\n\n\n6\nBrain death\nApnea, areflexia, and/or electroencephalographic silence\n\n\n\nSo the PCPC is a Likert item with 6 levels. The author states\n\nIn this study it has been demonstrated that PCPC [is] reliable and valid for the measurement of short-term morbidity in children after paediatric intensive care.\n\nIt looks as though some authors also include death along with brain death as a score of 6.\nIt may be that this ordinal outcome is sufficient as a primary outcome, rather than the composite of “survival to discharge” and “small change in PCPC”. Anyone with a score less than 6 has survived to the given day, and then the remaining scores reflect cognitive function. How long is the usual length of stay? Likely distribution of PCPC?\nPCPC at:\n\nadmission\nPICU discharge\nhospital discharge\n12 weeks?\n\n\n\n\n\nReferences\n\nFiser, Debra Henry. 1992. “Assessing the Outcome of Pediatric Intensive Care.” The Journal of Pediatrics 121 (1): 68–74. https://doi.org/10.1016/s0022-3476(05)82544-2.",
+    "crumbs": [
+      "Home",
+      "Notes",
+      "Pediatric Cerebral Performance Category Scale"
+    ]
   },
   {
     "objectID": "index.html",
@@ -74,114 +197,27 @@
     "href": "index.html#analysis",
     "title": "ANZIC PCAC Trial",
     "section": "Analysis",
-    "text": "Analysis\nHave a look at https://www.nejm.org/doi/full/10.1056/NEJMoa1806842 which similarly considered survival to 30-days and survival to discharge along with ordinal outcomes (also https://ccforum.biomedcentral.com/counter/pdf/10.1186/cc10240.pdf).\nWhat about other methods for joint modelling of survival and funcitonal decline (e.g. https://www.dovepress.com/comparing-methods-to-combine-functional-loss-and-mortality-in-clinical-peer-reviewed-fulltext-article-CLEP?"
+    "text": "Analysis\nHave a look at https://www.nejm.org/doi/full/10.1056/NEJMoa1806842 which similarly considered survival to 30-days and survival to discharge along with ordinal outcomes (also https://ccforum.biomedcentral.com/counter/pdf/10.1186/cc10240.pdf).\nWhat about other methods for joint modelling of survival and funcitonal decline (e.g. https://www.dovepress.com/comparing-methods-to-combine-functional-loss-and-mortality-in-clinical-peer-reviewed-fulltext-article-CLEP?"
   },
   {
-    "objectID": "notes/pcpc.html",
-    "href": "notes/pcpc.html",
-    "title": "Pediatric Cerebral Performance Category Scale",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "The paediatric cerebral performance category (PCPC) scale appears to come from Fiser (1992). Table 1 of Fiser (1992) reports the PCPC as follows:\n\n\n\n\n\n\n\n\nScore\nCategory\nDescription\n\n\n\n\n1\nNormal\nNormal; at age-appropriate level; school-age child attending regular school classroom\n\n\n2\nMild disability\nConcious, alert, and able to interact at age-appropriate level; school-age child attending regular school classroom but grade perhaps not appropriate for age; possibility of mild neuro-logic deficit\n\n\n3\nModerate disability\nConcious; sufficient cerebral function for age-appropriate independent activities of daily life; school-age child attending special education classroom and/or learning deficit present\n\n\n4\nSevere disability\nConcious; dependent on others for daily support because of impaired brain function\n\n\n5\nComa or vegetative state\nAny degree of coma without the presence of all brain death criteria; unawareness, even if awake in appearance, without interaction with environment; cerebral unresponsiveness and no evidence of cortex function (not aroused by verbal stimuli); possibility of some reflexive response, spontaneous eye-opening, and sleep-wake cycles\n\n\n6\nBrain death\nApnea, areflexia, and/or electroencephalographic silence\n\n\n\nSo the PCPC is a Likert item with 6 levels. The author states\n\nIn this study it has been demonstrated that PCPC [is] reliable and valid for the measurement of short-term morbidity in children after paediatric intensive care.\n\nIt looks as though some authors also include death along with brain death as a score of 6.\nIt may be that this ordinal outcome is sufficient as a primary outcome, rather than the composite of “survival to discharge” and “small change in PCPC”. Anyone with a score less than 6 has survived to the given day, and then the remaining scores reflect cognitive function. How long is the usual length of stay? Likely distribution of PCPC?\nPCPC at:\n\nadmission\nPICU discharge\nhospital discharge\n12 weeks?\n\n\n\n\n\nReferences\n\nFiser, Debra Henry. 1992. “Assessing the Outcome of Pediatric Intensive Care.” The Journal of Pediatrics 121 (1): 68–74. https://doi.org/10.1016/s0022-3476(05)82544-2.",
-    "crumbs": [
-      "Home",
-      "Notes",
-      "Pediatric Cerebral Performance Category Scale"
-    ]
+    "text": "The aim is to conduct a trial similar to STEPCARE trial but in the context of paediatrics. This site contains notes and documentation related to the planned trial.\nThere is a registry, PediRESQ which has detailed observational data on pediatric cardiac arrests."
   },
   {
-    "objectID": "notes/map.html",
-    "href": "notes/map.html",
-    "title": "Mean Arterial Pressure Targets",
-    "section": "",
-    "text": "Cardiac cycle events can be divided into diastole and systole. Diastole represents ventricular filling, and systole represents ventricular contraction/ejection. The definition of mean arterial pressure (MAP) is the average arterial pressure throughout one cardiac cycle, systole, and diastole. MAP is influenced by cardiac output and systemic vascular resistance, each of which is influenced by several variables.\nA common method used to estimate the MAP is the following formula: MAP = DP + 1/3(SP – DP) or MAP = DP + 1/3(PP), where DP is the diastolic blood pressure, SP is the systolic blood pressure, and PP is the pulse pressure.",
-    "crumbs": [
-      "Home",
-      "Notes",
-      "Mean Arterial Pressure Targets"
-    ]
-  },
-  {
-    "objectID": "notes/map.html#what-is-mean-arterial-pressure-map",
-    "href": "notes/map.html#what-is-mean-arterial-pressure-map",
-    "title": "Mean Arterial Pressure Targets",
-    "section": "",
-    "text": "Cardiac cycle events can be divided into diastole and systole. Diastole represents ventricular filling, and systole represents ventricular contraction/ejection. The definition of mean arterial pressure (MAP) is the average arterial pressure throughout one cardiac cycle, systole, and diastole. MAP is influenced by cardiac output and systemic vascular resistance, each of which is influenced by several variables.\nA common method used to estimate the MAP is the following formula: MAP = DP + 1/3(SP – DP) or MAP = DP + 1/3(PP), where DP is the diastolic blood pressure, SP is the systolic blood pressure, and PP is the pulse pressure.",
-    "crumbs": [
-      "Home",
-      "Notes",
-      "Mean Arterial Pressure Targets"
-    ]
-  },
-  {
-    "objectID": "notes/map.html#why-have-map-targets",
-    "href": "notes/map.html#why-have-map-targets",
-    "title": "Mean Arterial Pressure Targets",
-    "section": "Why have MAP targets?",
-    "text": "Why have MAP targets?\nHave a look at Lim et al. (2023). As a bit of a summary (note this is in adults):\n\nBrain injury accounts for two-thirds of deaths in patients resuscitated from OHCA\nOne key element of neuroprotection is optimising cerebral blood flow, which is determined by MAP and cerebrovascular resistance\nThere is limited evidence on haemodynamic management after resuscitation, and the optimal MAP is unclear.\n\nFor paediatric post-cardiac arrest care (PCAC), have a look at Topjian et al. (2019) which covers many different facets of PCAC care. Focus of this trial is blood pressure management:\n\nhemodynamic instability after ROSC is common\nearly hypotension after pediatric cardiac arrest is associated with lower survival to hospital discharge\nwhen post–cardiac arrest hypotension is present, it is not clear whether increasing the blood pressure through administration of fluids and inotropes/vasopressors can mitigate harm.\n\nFor hemodynamic monitoring, the checklist is:\n\nset specific goals\nuse cardiac telemetry\nmonitor arterial blood pressure\nuse parenteral fluid bolus with or without inotropes or vasopressors to maintain a systolic blood pressure greater than the fifth percentile for age and sex",
-    "crumbs": [
-      "Home",
-      "Notes",
-      "Mean Arterial Pressure Targets"
-    ]
-  },
-  {
-    "objectID": "notes/planning.html",
-    "href": "notes/planning.html",
-    "title": "Planning Notes",
-    "section": "",
-    "text": "Response to initial questions was provided on 2023-11-13. The following summarises some of these responses\nQ16. Do you have any design features in mind?\n\npragmatic\nhealthcare-embedded\nadaptation: sample size\nregistry (Pedires-Q) embedded\n\nQ20. Brief statement of the research question.\nI want to know whether aiming for an personalised target MAP based on cerebral auto-regulation assessment is better than (alternative treatment strategy/ies) aiming for a target MAP of 5th - 25th percentile for age? [maybe consider a usual care arm, which is &gt;5th, but not often achieved] among children who are early post cardiac arrest and who don’t have severe existing brain injury, with respect to its average effect on the (outcome/s) survival to hospital discharge with favorable neurologic outcome (Pediatric Cerebral Performance Category of 1-3 or no change from baseline).\nQ28. What is the broad population or condition of interest?\nCardiac arrest (in hospital and out-of-hospital), children 0-18 years old?\nQ30. Location/setting?\nPICU\nQ35. What kind of decision do you want to inform?\nTo recommend strategy for a group/population\nQ36. Name of drug/procedure\nTitrate pressors (or give fluid/blood) to achieve a individualized MAP for up to 72hr measured by arterial line (continuous) (intravenous)\nQ43. With what contingency if treatment cannot be implemented as planned?\nClinician to re-set target BP at their discretion? Eg if target not achieved despite adequate cardiac filling and NA, Adr &gt;0.1?\nQ55. What (possibly unmeasurable) outcome/ effect are you hoping to achieve with the intervention?\nLong term survival with favourable neurological function\nQ57. What measurable quantity do you propose to use to capture/ measure the outcome?\nPediatric Cerebral Performance Category\nQ58. When do you propose to capture/ measure the endpoint?\nAt the time of hospital discharge or X days post-enrolment, whichever is first\nQ59. How and by whom will the endpoint be captured/ measured?\nBlinded clinician trained to score\nQ61. Apart from the intervention/ comparator, what other factors are important drivers of the endpoint?\nAll other aspects of intensive care, site factors, individual factors (age, baseline severity,…)",
-    "crumbs": [
-      "Home",
-      "Notes",
-      "Planning Notes"
-    ]
-  },
-  {
-    "objectID": "meetings/2023-11-08.html",
-    "href": "meetings/2023-11-08.html",
-    "title": "2023-11-08",
-    "section": "",
-    "text": "Focus: platform trial in paediatric post-cardiac arrest care/manipulation",
-    "crumbs": [
-      "Home",
-      "Meetings",
-      "2023-11-08"
-    ]
-  },
-  {
-    "objectID": "meetings/2023-11-08.html#acronyms",
-    "href": "meetings/2023-11-08.html#acronyms",
-    "title": "2023-11-08",
+    "objectID": "about.html#acronyms",
+    "href": "about.html#acronyms",
+    "title": "About",
     "section": "Acronyms",
-    "text": "Acronyms\n\nOHCA: out-of-hospital cardiac arrest\nIHCA: in-hospital cardiac arrest\nMAP: mean arterial pressure\nBP: blood pressure",
-    "crumbs": [
-      "Home",
-      "Meetings",
-      "2023-11-08"
-    ]
+    "text": "Acronyms\n\nABG\n\narterial blood gas test\n\nANZICS\n\nAustralian and New Zealand Intensive Care Society\n\nBP\n\nblood pressure\n\nCICU\n\nchildren’s intensive care unit\n\nCPR\n\ncardiopulmonary resuscitation\n\nECOM\n\nextracorporeal membrane oxygenation\n\nIHCA\n\nin-hospital cardiac arrest\n\nMAP\n\nmean arterial blood pressure\n\nOHCA\n\nout-of-hospital cardiac arrest\n\nPaO2\n\npartial pressure of oxygen in the arterial blood\n\nPCAC\n\npost–cardiac arrest care\n\nROSC\n\nreturn of spontaneous circulation, defined as return of a perfusing heart rhythm accompanied by the presence of a palpable central pulse"
   },
   {
-    "objectID": "meetings/2023-11-08.html#blood-pressure-domain",
-    "href": "meetings/2023-11-08.html#blood-pressure-domain",
-    "title": "2023-11-08",
-    "section": "Blood pressure domain",
-    "text": "Blood pressure domain\n\nintervention: intravenous titrate pressors to achieve target MAP measured by arterial line for up to 72 hours? 5th - 25th percentile MAP for age, titrated to achieve BP following protocol based on cerebral autoregulation model\n\n\n\nrecommended versus personalised target (auto-regulation)\nrequire arterial line (60% have at time of arrest?)\nduration of arrest?\ntime since arrest? 12 hours too long?\nwhat heart needs and what brain needs may be different, may have harm on one but benefit on other\ntitrate therapy\nbe overly inclusive then take subset\nnon-invasive blood pressure monitoring\ncan record and store continuous blood line data in high frequency at Westmead, but not generally available. Continuous waveform ABP tracings, substudy.\nburden of hyportension, better than single blood pressure points over time\nhow to personalise the blood pressure target?\n\ncerebral auto-regulation, S-shape curve, use combo of brain tissue oxygenation and arterial blood pressure to compute how narrow the flat portion of curve is, and where from right/left perspective. Middle of plateau about 75th percentile for age…\nchallenge to do this dynamically is need more data to determine curve, minimum 4 hours of data to get initial curve, more data, better curve. Have used in traumatic brain injury trial. Re-evaluate blood pressure goal every 4 hours, add more data into the curve. Safety factors baked in. Re-evaluate blood pressure and revise target every 4-6 hours.\nalternatively, do high low group: 10th percentile vs 75th percentile\nstratify patients on analysis end\ndo calculations on bed-side laptop\nmay need cluster randomisation from an education/implementation perspective\n\nmay have trouble differentiating what is due to intervention and what is due to differences across centres.\n\n\ncurrent recommendations? 5th-25th centile?\nbenefit dynamic individualised target rather than static target, better or worse?\n\ndose response?\n\nhow long to maintain the intervention, target blood pressure for? Generally 72 hours, is that too long? Reasonable start point. Do PCAC for 96 hours.Do collect data up to 96 hours in REDCap (the registry?).\nthink about safety factors if shooting for higher blood pressure…\n\nmyocardial dysfunction\nprevent potential harm trying to balance cardio-pulmonary and brain\ndon’t want treating clinicians deviating from the protocol due to perceived risks\n\ninclude post-operative kids or exclude them\nstratify by severity of injury, duration/location of arrest?\n\nWhy stratify? Expect different outcomes? Or intervene differently?\n\nexclude non-ECMO?\nthere’s talk of a registry, so trial utilises existing registry?\n\nOnly include kids who have potential to benefit (exclude unrecoverable).\nPICAC study? 6 hours, transport time puts in 7-8 hour window\nPAEDI-RESCUE study?",
-    "crumbs": [
-      "Home",
-      "Meetings",
-      "2023-11-08"
-    ]
-  },
-  {
-    "objectID": "meetings/2023-11-08.html#primary-outcome",
-    "href": "meetings/2023-11-08.html#primary-outcome",
-    "title": "2023-11-08",
-    "section": "Primary outcome:",
-    "text": "Primary outcome:\n\nsurvival to hospital discharge and adequate score on paediatric cerebral palsy (PCP) scale\n\nis survival to discharge a common endpoint?\nany issues with it? Interventions alter length of stay but not survival? discharge alive earlier, but similar outcomes overall by 6 months say?\n\nbinary outcome, any power issues? Have 65 sites on registry but not all would participate in trial. 100s per group or 1000s per group?",
-    "crumbs": [
-      "Home",
-      "Meetings",
-      "2023-11-08"
-    ]
+    "objectID": "about.html#terms",
+    "href": "about.html#terms",
+    "title": "About",
+    "section": "Terms",
+    "text": "Terms\n\nhemodynamic instability\n\noccurs when there’s abnormal or unstable blood pressure, which can cause inadequate blood flow to organs\n\nhypertension\n\nhigh blood pressure\n\nhypotension\n\ndecrease in systemic blood pressure below accepted low values"
   }
 ]
