@@ -1,0 +1,119 @@
+---
+title: 2024-05-17
+subtitle: Follow-up Meeting
+date: 2024-05-17
+date-modified: last-modified
+---
+
+## Notes
+
+- keen to progress idea of platform study, do pilot with CHOP
+- IRC international resucitation council
+- not much in literature, about 8 papers
+- what do we need?
+  - what power could we expect to have from the participants we could enrol
+  - use functional outcome as primary endpoint
+  - PCPC score
+    - baseline
+    - post-arrest (at ROSC?)
+    - at discharge
+  - how many survive an arrest event
+  - just IHCA patients, or OHCA within 6 hours as well
+  - invasive/non-invasive blood pressures
+  - infant blood pressure target is different, but may be the majority of arrest events
+    - intervention tailored to patient subgroups?
+    - most papers have taken the whole cohort
+    - some look at ECMO vs no ECMO, some exclude ECMO
+    - include all comers, or restrict inclusion?
+    - most pragmatic approach, being inclusive
+    - personalised approach vs centile approach or previously recommended centile approach
+      - feasability issues with personalised approach
+      - actual number may not be different to the centile recommendation
+      - alternative centile, need to justify one
+    - recommendations will be changed towards the end of the year
+    - target will be higher
+    - current is > 5% for age
+- cerebral profusion testing
+- CHOP, Texas, largest cohort in terms of numbers
+  - post-cardiac surgery
+- how many children overall and in the specific subgroups
+- what their immediate post-arrest score looks like and at discharge
+- primary outcome is binary, survival and favourable outcome at discharge
+  - 1 - normal, 2 - mild, so 1 - 2 favourable, caveat no change from baseline, some already abnormal PCPC
+  - 3 - moderate, 4 - severe, 5 - coma, 6 - death
+- invasive vs cuff (non-invasive) and time at which first blood pressure is measured, 0 to 6 hours? (PEDI-resQ)
+  - every 6 hour epoch after arrest event for first 96 hours
+  - if survival to 96 hours, that is gold standard
+  - don't have control of blood in first 6 hours if OHCA as not in ICU, so may exclude them as ineligible
+  - any blood pressure documented in the first 6 hours (high, low in PREDIRESQ)
+  - minimum blood pressure or AUC? Where is the biological plausability
+    - about maintaining a range
+  - high (max) low (min) measurements each 6 hours (Systolic, disastolic, MAP)
+    - distinguishes between invasive and non-invasive
+- numbers are pretty small, even internationally
+- outcome binary...
+- prefer to use the data as it is
+- 282 arrest events in 5 years on PEDIRES-Q, CHW
+  - with entry conditions, maybe about 191 in 5 years
+  - about the same number each year
+  - more in hospital than out of hospital
+  - would need more centres
+  - CHOP, CHW, Netherlands, Ohio, exclded single ventricles, total number was 400 over 5 years
+- look at a range of sample sizes
+  - 100 at minimum up to 400 as maximum
+  - how many enter platform in a year
+  - collecting data, CHW, starship, Gold Coast?
+  - if had 10 centres would get 400, between 10 to 30 centres may be possible
+  - whole PEDIRES-Q July 2015 to 2022, 
+    - 1,119 achieve ROSC without ECMO, 332 excluded as no documented blood pressure
+    - 787 total over 7 year period, all centres.
+    - more centres added since 2022
+    - requirements: <18 years, ROSC without ECMO, survive at least 6 hours, have documented blood pressure
+    - so 400 to 800 may be reasonable number...
+- distribution of PCPC scores
+  - at time of discharge  
+    - 32% - 1
+    - 13.3% -  2 (45% favourable outcome)
+    - 41% - 6
+    - 6.3% - 3
+    - xx - 4
+    - 0.4% - 5
+  - can we get the joint distribution: baseline by discharge PCPC scores?
+- CHW on track with international, so numbers should be similar
+- we admit < 16 years, international be < 18 years, some more traumatic cases than we have
+- international may include OHCA and ECMO, do we want to include them?
+  - could have higher sample size if include ECMO
+  - why no ECMO? very different type of cases?
+- refractory arrest element more important than ECMO
+  - time it takes to reach blood pressure
+  - prolonged arrest events
+- in 2023
+  - 14 ECPR events, most they've ever had 
+  - 4 in 2022
+  - 4 in 2021
+  - 8 in 2020
+- overrepresentation in worse outcome score categories
+- modify figures if including these
+- total approximately, 20,000 cardiac arrests in a year and 50% survive to hospital discharge
+- intervention effect mostly in converting 3s 4s into 1s 2s or avoiding deaths?
+  - most difference in 5s and 6s?
+- MAP only one component, intra-arrest (inter-arrest?) is another factor
+  - quality of CPR, adjuncts, PCAC in first 6 hours is one piece
+- some with outcome category 2 become category 1?
+  - is that a good outcome as well?
+- difference in the achieved MAP levels between groups?
+  - 10th centile vs 40 to 50 centile
+- all the centres having a standardised way of selecting personalised target will be difficult
+  - personlised too difficult to implement across all centres.
+    - think that this is the ideal, but not ready to implement
+  - stick with fixed target
+- below or at 50th centile vs minimum of ~ 10th centile, at least 5th centile
+- CHOP uses MAP-ops (personalised)
+- can't use the cerenbral autoregulation as not enough people do it
+- MAP most relevant of the 3 blood pressure measuremenmts (physiologically)
+- CHW data is stored on the CHOP database
+- dashboard to real-time benchmark against sites
+- 26th June meeting
+  - meet again before this meeting
+  - Tuesday 18th, free 10 to 1pm / Thursday 20th (free all morning)?
+  - 20th Thursday 10 am
