@@ -21,6 +21,7 @@ website:
       - auto: meetings
       - auto: notes
       - auto: references
+      - auto: sample-size
 
 format:
   html:
