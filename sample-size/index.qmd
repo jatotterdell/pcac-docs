@@ -19,18 +19,27 @@ Consider two options:
 
 ## Power
 
-- sample size range from 400 to 800
-- effect size range from 0.5 to 1
-
 ```{r}
 #| label: setup
-library(tictoc)
+
+# Data
 library(dplyr)
 library(tidyr)
+
+# Parallel
 library(future.apply)
 library(furrr)
+
+# Plotting
 library(ggplot2)
+library(scico)
+library(paletteer)
 library(showtext)
+library(patchwork)
+
+# Misc
+library(ordinal)
+library(tictoc)
 
 font_add_google("Lora", "lora")
 theme_set(theme_bw(base_family = "lora", base_size = 12))
@@ -39,7 +48,7 @@ theme_set(theme_bw(base_family = "lora", base_size = 12))
 ### Binary
 
 ```{r}
-#| label: simulated-binary-power
+#| label: binary-power-functions
 #| cache: true
 
 # Proportion who survive with favourable outcome at discharge
@@ -53,6 +62,15 @@ p0_to_p1 <- function(p0, or = 1) {
   o <- odds(p0)
   p1 <- prob(or * o)
   return(p1)
+}
+
+binary_power <- function(p0, or = 1, n = 400) {
+  p1 <- p0_to_p1(p0, or)
+  n2 <- n / 2
+  z <- qnorm(1 - 0.05 / 2)
+  tmp <- abs(log(or)) * sqrt(1 / (1 / (n2 * (p1 * (1 - p1))) + 1 / (n2 * p0 * (1 - p0)))) - z
+  pow <- pnorm(tmp)
+  return(pow)
 }
 
 run_binary <- function(p0, or = 1, n = 400) {
@@ -74,33 +92,220 @@ replicate_binary <- function(m, p0, or, n) {
 dd <- expand_grid(
   m = 10000,
   p0 = surv_fav_discharge,
-  or = seq(0.5, 1, by = 0.05),
-  n = seq(400, 800, 100)
-)
+  or = seq(1, 2, by = 0.01),
+  n = seq(400, 800, 10)
+) |>
+  mutate(power = binary_power(p0, or, n))
 
-plan(multicore, workers = 22)
-tic()
-dd <- dd |>
-  mutate(
-    power = future_pmap_dbl(dd, replicate_binary, .options = furrr_options(seed = TRUE))
-  )
-toc()
+# plan(multicore, workers = 22)
+# tic()
+# dd <- dd |>
+#   mutate(
+#     power_sim = future_pmap_dbl(dd, replicate_binary, .options = furrr_options(seed = TRUE))
+#   )
+# toc()
 ```
 
 ```{r}
 #| label: fig-simulated-binary-power
-#| fig-cap: Power for binary outcome by odds ratio and sample size. Assumes a probability of primary outcome of 0.54 in the control group.
+#| fig-cap: |
+#|    Power for binary outcome by odds ratio and sample size.
+#|    Assumes a probability of favourable outcome of 0.54 in the control group.
+#|    For n = 400, power 0.80 for odds ratio of 1.79, i.e. increase from 0.54 to 0.68.
+#|    For n = 800, power 0.80 for odds ratio of 1.50, i.e. increase from 0.54 to 0.64.
 #| fig-height: 3
+sub_dd <- dd |>
+  filter(n %in% c(400, 800), between(power, 0.795, 0.805))
 ggplot(dd, aes(or, power)) +
-geom_line(aes(colour = factor(n))) +
-geom_hline(aes(yintercept = 0.80), linetype = 2) +
-  labs(x = "Odds ratio", y = "Power", colour = "Total sample size, n\n(n/2 per arm)") +
-  scale_y_continuous(breaks = seq(0, 1, 0.2), limits = c(0, 1))
+  geom_line(aes(colour = n, group = n)) +
+  geom_hline(aes(yintercept = 0.80), linetype = 2) +
+  labs(x = "Odds ratio", y = "Power", colour = "Total sample size\nn (n/2 per arm)") +
+  scale_y_continuous(breaks = seq(0, 1, 0.2), limits = c(0, 1)) +
+  scale_color_paletteer_c("viridis::plasma") +
+  geom_segment(data = sub_dd, aes(x = or, xend = or, y = 0, yend = 0.8)) +
+  geom_label(data = sub_dd, aes(label = or, y = 0), family = "lora", size = 3)
 ```
 
 ### Ordinal
 
 ```{r}
-# Distribution of PCPC scores at discharge
+#| label: fig-pcpc-discharge
+#| fig-cap: |
+#|   Distribution of PCPC scores at discharge.
+#| fig-height: 3
+#| fig-width: 4
 pcpc_discharge <- c(253, 105, 52, 53, 3, 321) / 787
+pcpc_discharge_df <- tibble(score = 1:6, p = pcpc_discharge)
+ggplot(pcpc_discharge_df, aes(score, p)) +
+  geom_col() +
+  scale_x_continuous("PCPC score at discharge", breaks = 1:6) +
+  labs(y = "Proportion")
+```
+
+```{r}
+#| label: ordinal-power-functions
+p0_to_p1_ordinal <- function(p0, or = 1) {
+  cp <- cumsum(c(0, p0))
+  alph <- qlogis(cp)
+  p1 <- diff(plogis(alph + log(or)))
+  return(p1)
+}
+
+ordinal_power <- function(p0 = pcpc_discharge, or = 1, n = 400) {
+  p1 <- p0_to_p1_ordinal(p0, or)
+  p_bar <- (p0 + p1) / 2
+  n2 <- n / 2
+  z <- qnorm(1 - 0.05 / 2)
+  tmp <- sqrt(n2 * (1 - sum(p_bar^3)) * log(or)^2/6) - z
+  pow <- pnorm(tmp)
+  return(pow)
+}
+
+run_ordinal <- function(p0, or = 1, n = 400) {
+  p1 <- p0_to_p1_ordinal(p0, or)
+  y0 <- rmultinom(1, n / 2, prob = p0)
+  y1 <- rmultinom(1, n / 2, prob = p1)
+  y <- rbind(t(y0), t(y1))
+  x <- c(0, 1)
+  fit <- vglm(y ~ x, cumulative(parallel = TRUE))
+  out <- anova(fit, test = "LRT")$`Pr(>Chi)`
+  return(out)
+}
+
+ordinal_sim_power <- function(m, p0, or, n) {
+  return(mean(future_replicate(m, run_ordinal(p0, or, n)) < 0.05))
+}
+
+dd <- expand_grid(
+  m = 1000,
+  p0 = list(pcpc_discharge),
+  or = seq(1, 2, by = 0.01),
+  n = seq(400, 800, 10)
+) |>
+  rowwise() |>
+  mutate(power = ordinal_power(or = or, n = n)) |>
+  ungroup()
+
+# plan(multicore, workers = 22)
+# tic()
+# dd_sim <- dd |>
+#   select(-power) |>
+#   filter(or %in% seq(1, 1.5, by = 0.1)) %>%
+#   mutate(
+#     power_sim = future_pmap_dbl(.l = ., ordinal_sim_power, .options = furrr_options(seed = TRUE))
+#   )
+# toc()
+```
+
+```{r}
+#| label: fig-ordinal-power
+#| fig-cap: |
+#|    Power for ordinal outcome by cumulative odds ratio and sample size.
+#|    Assumes a distribution of PCPC at discharge as in the second row.
+#|    For n = 400, power 0.80 for odds ratio of 1.67.
+#|    For n = 800, power 0.80 for odds ratio of 1.44.
+#| fig-height: 6
+sub_dd <- dd |>
+  filter(n %in% c(400, 800), between(power, 0.794, 0.807))
+p1 <- ggplot(dd, aes(or, power)) +
+  geom_line(aes(colour = n, group = n)) +
+  geom_hline(aes(yintercept = 0.80), linetype = 2) +
+  labs(x = "Odds ratio", y = "Power", colour = "Total sample size\nn (n/2 per arm)") +
+  scale_y_continuous(breaks = seq(0, 1, 0.2), limits = c(0, 1)) +
+  scale_color_paletteer_c("viridis::plasma") +
+  geom_segment(data = sub_dd, aes(x = or, xend = or, y = 0, yend = 0.8)) +
+  geom_label(data = sub_dd, aes(label = or, y = 0), family = "lora", size = 3)
+
+dd_n <- tibble(
+  n = "n = 400",
+  score = 1:6,
+  p0 = pcpc_discharge,
+  p1 = p0_to_p1_ordinal(pcpc_discharge, 1.67)
+) |>
+  bind_rows(tibble(
+    n = "n = 800",
+    score = 1:6,
+    p0 = pcpc_discharge,
+    p1 = p0_to_p1_ordinal(pcpc_discharge, 1.44)
+  )) |>
+  pivot_longer(p0:p1) |>
+  mutate(name = factor(name, labels = c("Control", "Treatment")))
+
+p2 <- ggplot(dd_n, aes(score, value)) +
+  facet_wrap(~n) +
+  geom_col(aes(fill = name), position = position_dodge()) +
+  scale_fill_manual(values = viridisLite::plasma(2, begin = 0.1, end = 0.9)) +
+  scale_x_continuous("PCPC at discharge", breaks = 1:6) +
+  labs(y = "Proportion", fill = "Arm")
+
+p1 / p2
+```
+
+### Using Baseline
+
+The Ushpol paper does not provide the joint distribution of baseline and discharge, but we can get an idea. We know that 424 / 787 had a favourable outcome. We also know that 358 had a score of 1 or 2 at baseline. This means that 66 participants were "favourable" because despite having a score greater than 2 at discharge, this score was equal to or better than their baseline score. For arguments sake, lets say that 33 were 3's at baseline and 3's at discharge, and that 33 were 4's at baseline and 4's at discharge. So the joint distribution might look something like
+
+```{r}
+#| eval: false
+library(VGAM)
+
+pcpc_baseline <- c(449, 93, 61, 77, 9, 0) / (787 - 98)
+pcpc_baseline_n <- round(pcpc_baseline * 787)
+
+p0_to_p1_ordinal_baseline <- function(p0, or = 1) {
+  t(apply(p0, 1, \(x) p0_to_p1_ordinal(x, or = 2)))
+}
+
+
+generate_ordinal_baseline <- function(p0, or = 1, n = 2000) {
+  n0 <- drop(rmultinom(1, n / 2, prob = pcpc_baseline))
+  n1 <- drop(rmultinom(1, n / 2, prob = pcpc_baseline))
+  p1 <- p0_to_p1_ordinal_baseline(p0, 2)
+  y0 <- t(sapply(1:5, \(x) rmultinom(1, size = n0[x], prob = p0[x, ])))
+  y1 <- t(sapply(1:5, \(x) rmultinom(1, size = n1[x], prob = p1[x, ])))
+  b <- rep(1:5, times = 2)
+  x <- rep(0:1, each = 5)
+  y <- rbind(y0, y1)
+  list(n = c(n0, n1), y = y, x = x, b = factor(b, levels = 1:5))
+}
+
+pcpc_joint_n <- matrix(
+  c(253,  0,  0,  0, 0,
+     50, 50,  0,  0, 0,
+     19,  5, 30,  0, 0,
+     15,  5,  3, 33, 0,
+      0,  0,  1,  1, 1,
+    176, 46, 36, 54, 8), 5, 6
+)
+p0 <- t(apply(pcpc_joint_n, 1, \(x) x / sum(x)))
+p1 <- p0_to_p1_ordinal_baseline(p0, 2)
+
+pcpc_joint_df <- as_tibble(p0, .name_repair = "universal", rownames = "baseline") |>
+  pivot_longer(-baseline, names_to = "discharge", names_prefix = "...", values_to = "p0") |>
+  bind_cols(
+    as_tibble(p1, .name_repair = "universal", rownames = "baseline") |>
+  pivot_longer(-baseline, names_to = "discharge", names_prefix = "...", values_to = "p1") |>
+  select(p1)
+  ) |>
+  pivot_longer(p0:p1) |>
+  mutate(name = factor(name, labels = c("Control", "Treatment")))
+ggplot(pcpc_joint_df, aes(discharge, value)) +
+  facet_wrap( ~ baseline) +
+  geom_col(aes(fill = name), position = position_dodge()) +
+  scale_fill_manual(values = scico(2, palette = "berlin")) +
+  labs(y = "Proportion", fill = "Arm", x = "PCPC at discharge")
+```
+
+
+```{r}
+#| eval: false
+dat <- generate_ordinal_baseline(p0, 2, 10000)
+dd <- tibble(
+  y = dat$y,
+  x = dat$x,
+  b = dat$b
+)
+fit <- vglm(y ~ x + b, data = dd, cumulative(parallel = TRUE))
+fit_pp <- vglm(y ~ x + b, data = dd, cumulative(parallel = FALSE ~ b))
+fit_mm <- vglm(y ~ x + b, data = dd, multinomial(parallel = FALSE ~ b))
 ```
