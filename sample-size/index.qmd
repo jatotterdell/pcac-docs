@@ -167,7 +167,7 @@ pcpc_discharge_df <- tibble(score = 1:6, p = pcpc_discharge) |>
 pcpc_baseline_df <- tibble(score = 1:6, p = pcpc_baseline) |>
   mutate(group = "Baseline")
 ggplot(bind_rows(pcpc_baseline_df, pcpc_discharge_df), aes(score, p)) +
-  facet_wrap( ~ group) +
+  facet_wrap(~group) +
   geom_col() +
   scale_x_continuous("PCPC score", breaks = 1:6) +
   labs(y = "Proportion")
@@ -357,6 +357,52 @@ fit_pp <- vglm(y ~ x + b, data = dd, cumulative(parallel = FALSE ~ 1 + b))
 vglm(y ~ x, data = filter(dd, b == 4), cumulative(parallel = TRUE))
 
 attr(summary(fit), "coef3")[6, 4]
+```
 
 
+```{r}
+#| eval: false
+smod1 <- cmdstanr::cmdstan_model(file.path("stan", "ordinal.stan"))
+smod2 <- cmdstanr::cmdstan_model(file.path("stan", "ordinal-baseline.stan"))
+
+dat <- generate_ordinal_baseline(p0, 2, 400)
+dd2 <- tibble(
+  y = dat$y,
+  x = dat$x,
+  b = dat$b
+)
+dd1 <- dd2 |>
+  reframe(
+    y = t(colSums(y)),
+    .by = x
+  )
+
+sdat1 <- list(
+  N = nrow(dd1),
+  K = 6,
+  y = dd1$y,
+  x = dd1$x,
+  prior_counts = rep(1 / 2, 6),
+  prior_only = 0
+)
+sfit1 <- smod1$sample(data = sdat1)
+sdrws1 <- as_draws_rvars(sfit1$draws(c("p0", "b_x", "p")))
+
+sdat2 <- list(
+  N = nrow(dd2),
+  K = 6,
+  y = dd2$y,
+  x = dd2$x,
+  z = dd2$b,
+  prior_counts = rep(1 / 2, 6),
+  prior_only = 0
+)
+sfit2 <- smod2$sample(data = sdat2)
+sdrws2 <- as_draws_rvars(sfit2$draws(c("p0", "b_x", "p")))
+
+n <- dd2 |>
+  summarise(n = sum(y), .by = b) |>
+  pull(n)
+rfun(colSums)(sweep(sdrws2$p[1:5, ], 1, n, FUN = "*")) / sum(n)
+rfun(colSums)(sweep(sdrws2$p[6:10, ], 1, n, FUN = "*")) / sum(n)
 ```
