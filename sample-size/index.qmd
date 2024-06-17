@@ -10,16 +10,32 @@ execute:
 
 ## Background
 
+## Outcome
+
+The paediatric cerebral performance category (PCPC) scale appears in @Fiser1992. 
+Table 1 of @Fiser1992 reports the PCPC as follows:
+
+| Score | Category                 | Description                                                                                                                                                                                                                                                                                                                               |
+|---------|---------|------------------------------------------------------|
+| 1     | Normal                   | Normal; at age-appropriate level; school-age child attending regular school classroom                                                                                                                                                                                                                                                     |
+| 2     | Mild disability          | Concious, alert, and able to interact at age-appropriate level; school-age child attending regular school classroom but grade perhaps not appropriate for age; possibility of mild neuro-logic deficit                                                                                                                                    |
+| 3     | Moderate disability      | Concious; sufficient cerebral function for age-appropriate independent activities of daily life; school-age child attending special education classroom and/or learning deficit present                                                                                                                                                   |
+| 4     | Severe disability        | Concious; dependent on others for daily support because of impaired brain function                                                                                                                                                                                                                                                        |
+| 5     | Coma or vegetative state | Any degree of coma without the presence of all brain death criteria; unawareness, even if awake in appearance, without interaction with environment; cerebral unresponsiveness and no evidence of cortex function (not aroused by verbal stimuli); possibility of some reflexive response, spontaneous eye-opening, and sleep-wake cycles |
+| 6     | Brain death              | Apnea, areflexia, and/or electroencephalographic silence                                                                                                                                                                                                                                         
+
 ## Modelling
 
 Consider two options:
 
-- binary: survival to discharge with favourable outcome
-- ordinal: PCPC at discharge
+- binary outcome: survival to hospital discharge with a favourable outcome (PCPC score of 1 or 2, or return to baseline score). Assume a logistic regression model.
+- ordinal: PCPC score at discharge. Assume a proportional cumulative odds regression model
+
+
+## Power
 
 The power calculations use data from @Ushpol2024 to inform the assumptions.
 
-## Power
 
 ```{r}
 #| label: setup
@@ -134,7 +150,7 @@ ggplot(dd, aes(or, power)) +
 
 ### Ordinal
 
-@fig-pcpc-discharge shows the distribution of PCPC scores at discharge as reported in @Ushpol2024. The first row of @fig-ordinal-power shows the power curve for analysis which correctly assumes a proportional cumulative odds model for various odds ratios and sample sizes where the baseline distribution for the control group is assumed to be as in @fig-pcpc-discharge. 
+@fig-pcpc-discharge shows the distribution of PCPC scores at baseline and at discharge as reported in @Ushpol2024. The first row of @fig-ordinal-power shows the power curve for analysis which correctly assumes a proportional cumulative odds model for various odds ratios and sample sizes where the baseline distribution for the control group is assumed to be as in @fig-pcpc-discharge. 
 
 A sample size of 400 (200 per arm) would have power 0.80 for an odds ratio of 1.67, for example. The change in distribution of PCPC scores which correspond to such an odds ratio are shown in the second row of the figure. For example, a reduction from 0.40 with PCPC scores of 6 to ~0.29 with scores of 6.
 
@@ -143,12 +159,17 @@ A sample size of 400 (200 per arm) would have power 0.80 for an odds ratio of 1.
 #| fig-cap: |
 #|   Example distribution of PCPC scores at discharge.
 #| fig-height: 3
-#| fig-width: 4
+#| fig-width: 5
 pcpc_discharge <- c(253, 105, 52, 53, 3, 321) / 787
-pcpc_discharge_df <- tibble(score = 1:6, p = pcpc_discharge)
-ggplot(pcpc_discharge_df, aes(score, p)) +
+pcpc_baseline <- c(449, 93, 61, 77, 9, 0) / (787 - 98)
+pcpc_discharge_df <- tibble(score = 1:6, p = pcpc_discharge) |>
+  mutate(group = "Discharge")
+pcpc_baseline_df <- tibble(score = 1:6, p = pcpc_baseline) |>
+  mutate(group = "Baseline")
+ggplot(bind_rows(pcpc_baseline_df, pcpc_discharge_df), aes(score, p)) +
+  facet_wrap( ~ group) +
   geom_col() +
-  scale_x_continuous("PCPC score at discharge", breaks = 1:6) +
+  scale_x_continuous("PCPC score", breaks = 1:6) +
   labs(y = "Proportion")
 ```
 
@@ -166,7 +187,7 @@ ordinal_power <- function(p0 = pcpc_discharge, or = 1, n = 400) {
   p_bar <- (p0 + p1) / 2
   n2 <- n / 2
   z <- qnorm(1 - 0.05 / 2)
-  tmp <- sqrt(n2 * (1 - sum(p_bar^3)) * log(or)^2/6) - z
+  tmp <- sqrt(n2 * (1 - sum(p_bar^3)) * log(or)^2 / 6) - z
   pow <- pnorm(tmp)
   return(pow)
 }
@@ -251,15 +272,15 @@ p2 <- ggplot(dd_n, aes(score, value)) +
 p1 / p2
 ```
 
-### Using Baseline
+### Ordinal with baseline
 
-The Ushpol paper does not provide the joint distribution of baseline and discharge, but we can get an idea. We know that 424 / 787 had a favourable outcome. We also know that 358 had a score of 1 or 2 at baseline. This means that 66 participants were "favourable" because despite having a score greater than 2 at discharge, this score was equal to or better than their baseline score. For arguments sake, lets say that 33 were 3's at baseline and 3's at discharge, and that 33 were 4's at baseline and 4's at discharge. So the joint distribution might look something like
+@Ushpol2024 does not provide the joint distribution of PCPC scores at baseline and discharge, but we can get a rough idea. We know that 424 / 787 had a favourable outcome. We also know that 358 had a score of 1 or 2 at baseline. This means that 66 participants were "favourable" because despite having a score greater than 2 at discharge, this score was equal to or better than their baseline score. The joint distribution might look something like 
 
 ```{r}
-#| eval: false
+#| label: fig-pcpc-baseline-discharge
+#| fig-cap: Example distribution of PCPC at discharge conditional on PCPC at baseline.
 library(VGAM)
 
-pcpc_baseline <- c(449, 93, 61, 77, 9, 0) / (787 - 98)
 pcpc_baseline_n <- round(pcpc_baseline * 787)
 
 p0_to_p1_ordinal_baseline <- function(p0, or = 1) {
@@ -280,12 +301,14 @@ generate_ordinal_baseline <- function(p0, or = 1, n = 2000) {
 }
 
 pcpc_joint_n <- matrix(
-  c(253,  0,  0,  0, 0,
-     50, 50,  0,  0, 0,
-     19,  5, 30,  0, 0,
-     15,  5,  3, 33, 0,
-      0,  0,  1,  1, 1,
-    176, 46, 36, 54, 8), 5, 6
+  c(
+    253, 0, 0, 0, 0,
+    50, 50, 0, 0, 0,
+    19, 5, 30, 0, 0,
+    15, 5, 3, 33, 0,
+    0, 0, 1, 1, 1,
+    176, 46, 36, 54, 8
+  ), 5, 6
 )
 p0 <- t(apply(pcpc_joint_n, 1, \(x) x / sum(x)))
 p1 <- p0_to_p1_ordinal_baseline(p0, 2)
@@ -294,15 +317,24 @@ pcpc_joint_df <- as_tibble(p0, .name_repair = "universal", rownames = "baseline"
   pivot_longer(-baseline, names_to = "discharge", names_prefix = "...", values_to = "p0") |>
   bind_cols(
     as_tibble(p1, .name_repair = "universal", rownames = "baseline") |>
-  pivot_longer(-baseline, names_to = "discharge", names_prefix = "...", values_to = "p1") |>
-  select(p1)
+      pivot_longer(-baseline, names_to = "discharge", names_prefix = "...", values_to = "p1") |>
+      select(p1)
   ) |>
   pivot_longer(p0:p1) |>
   mutate(name = factor(name, labels = c("Control", "Treatment")))
+
+ggplot(pcpc_joint_df |> filter(name == "Control"), aes(discharge, value)) +
+  facet_wrap(~ paste0("Baseline PCPC: ", baseline)) +
+  geom_col() +
+  labs(y = "Proportion", fill = "Arm", x = "PCPC at discharge")
+```
+
+```{r}
+#| eval: false
 ggplot(pcpc_joint_df, aes(discharge, value)) +
-  facet_wrap( ~ baseline) +
+  facet_wrap(~baseline) +
   geom_col(aes(fill = name), position = position_dodge()) +
-  scale_fill_manual(values = scico(2, palette = "berlin")) +
+  scale_fill_manual(values = viridisLite::plasma(2, begin = 0.1, end = 0.9)) +
   labs(y = "Proportion", fill = "Arm", x = "PCPC at discharge")
 ```
 
@@ -316,6 +348,15 @@ dd <- tibble(
   b = dat$b
 )
 fit <- vglm(y ~ x + b, data = dd, cumulative(parallel = TRUE))
-fit_pp <- vglm(y ~ x + b, data = dd, cumulative(parallel = FALSE ~ b))
+fit_pp <- vglm(y ~ x + b, data = dd, cumulative(parallel = FALSE ~ 1 + b))
 fit_mm <- vglm(y ~ x + b, data = dd, multinomial(parallel = FALSE ~ b))
+
+fit_pp <- vglm(y ~ x + b, data = dd, cumulative(parallel = FALSE ~ 1 + b))
+dd$y[c(5, 10), 1:4] <- NA
+fit_pp <- vglm(y ~ x + b, data = dd, cumulative(parallel = FALSE ~ 1 + b))
+vglm(y ~ x, data = filter(dd, b == 4), cumulative(parallel = TRUE))
+
+attr(summary(fit), "coef3")[6, 4]
+
+
 ```
