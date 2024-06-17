@@ -17,6 +17,8 @@ Consider two options:
 - binary: survival to discharge with favourable outcome
 - ordinal: PCPC at discharge
 
+The power calculations use data from @Ushpol2024 to inform the assumptions.
+
 ## Power
 
 ```{r}
@@ -46,6 +48,10 @@ theme_set(theme_bw(base_family = "lora", base_size = 12))
 ```
 
 ### Binary
+
+In @Ushpol2024, 424 of 787 participants survived to discharge with a favourable outcome. @fig-binary-power shows the power curve for analysis assuming a logistic regression model for various odds ratios and sample sizes where a baseline proportion of 0.54 is assumed for the control group. 
+
+A sample size of 400 (200 per arm) would have power 0.80 for an odds ratio of 1.79, for example, an increase in proportion from 0.54 to 0.68 for survival to discharge with a favourable outcome.
 
 ```{r}
 #| label: binary-power-functions
@@ -107,7 +113,7 @@ dd <- expand_grid(
 ```
 
 ```{r}
-#| label: fig-simulated-binary-power
+#| label: fig-binary-power
 #| fig-cap: |
 #|    Power for binary outcome by odds ratio and sample size.
 #|    Assumes a probability of favourable outcome of 0.54 in the control group.
@@ -128,10 +134,14 @@ ggplot(dd, aes(or, power)) +
 
 ### Ordinal
 
+@fig-pcpc-discharge shows the distribution of PCPC scores at discharge as reported in @Ushpol2024. The first row of @fig-ordinal-power shows the power curve for analysis which correctly assumes a proportional cumulative odds model for various odds ratios and sample sizes where the baseline distribution for the control group is assumed to be as in @fig-pcpc-discharge. 
+
+A sample size of 400 (200 per arm) would have power 0.80 for an odds ratio of 1.67, for example. The change in distribution of PCPC scores which correspond to such an odds ratio are shown in the second row of the figure. For example, a reduction from 0.40 with PCPC scores of 6 to ~0.29 with scores of 6.
+
 ```{r}
 #| label: fig-pcpc-discharge
 #| fig-cap: |
-#|   Distribution of PCPC scores at discharge.
+#|   Example distribution of PCPC scores at discharge.
 #| fig-height: 3
 #| fig-width: 4
 pcpc_discharge <- c(253, 105, 52, 53, 3, 321) / 787
