@@ -73,6 +73,7 @@ data {
   int K; // number of response levels
   array[N, K] int y; // response record x level
   vector[N] x; // treatment group
+  array[N] int z; // baseline score
   vector[K] prior_counts; // prior for Dirichlet on cuts
   int prior_only;
 }
@@ -84,24 +85,30 @@ transformed data {
 }
 
 parameters {
-  simplex[K] p0;
+  array[K-1] simplex[K] p0;
   real b_x;
 }
 
 transformed parameters {
-  vector[K-1] alpha;
+  array[K-1] vector[K-1] alpha;
   matrix[N, K] p;
   vector[N] loglik; // store covariate pattern loglik contribution
   vector[N] eta = x * b_x;
-  alpha = make_cutpoints(p0, 1);
-  p = Pr(alpha, eta);
+  for(k in 1:K-1) {
+    alpha[k] = make_cutpoints(p0[k], 1);
+  }
+  for(n in 1:N) {
+    p[n] = Pr(alpha[z[n]], eta[n]);
+  }
   loglik = multinom_coef + log_lik(p, y);
 }
 
 model {
   // Prior model
-  target += normal_lpdf(b_x | 0, 1);
-  target += dirichlet_lpdf(p0 | prior_counts);
+  target += normal_lpdf(b_x | 0, 5);
+  for(k in 1:K-1) {
+    target += dirichlet_lpdf(p0[k] | prior_counts);
+  }
   // Observational model
   if (!prior_only)
     target += loglik;

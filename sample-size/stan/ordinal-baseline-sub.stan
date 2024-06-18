@@ -66,6 +66,16 @@ functions {
     }
     return out;
   }
+
+  real log_lik_n(row_vector p, array[] int y) {
+    int K = dims(y)[1];
+    real out = 0.0;
+    for(k in 1:K) {
+      out += y[k] * log(p[k]);
+    }
+    return out;
+  }
+
 }
 
 data {
@@ -85,30 +95,67 @@ transformed data {
 }
 
 parameters {
-  array[K-1] simplex[K] p0;
+  simplex[K] p0_1;
+  simplex[K-1] p0_2;
+  simplex[K-2] p0_3;
+  simplex[K-3] p0_4;
+  simplex[K-4] p0_5;
   real b_x;
 }
 
 transformed parameters {
-  array[K-1] vector[K-1] alpha;
+  vector[K-1] alpha_1;
+  vector[K-2] alpha_2;
+  vector[K-3] alpha_3;
+  vector[K-4] alpha_4;
+  vector[K-5] alpha_5;
   matrix[N, K] p;
   vector[N] loglik; // store covariate pattern loglik contribution
   vector[N] eta = x * b_x;
-  for(k in 1:K-1) {
-    alpha[k] = make_cutpoints(p0[k], 1);
-  }
+  alpha_1 = make_cutpoints(p0_1, 1);
+  alpha_2 = make_cutpoints(p0_2, 1);
+  alpha_3 = make_cutpoints(p0_3, 1);
+  alpha_4 = make_cutpoints(p0_4, 1);
+  alpha_5 = make_cutpoints(p0_5, 1);
   for(n in 1:N) {
-    p[n] = Pr(alpha[z[n]], eta[n]);
+    if(z[n] == 1) {
+      p[n] = Pr(alpha_1, eta[n]);
+      loglik[n] = multinom_coef[n] + log_lik_n(p[n], y[n]);
+    } else if (z[n] == 2) {
+      p[n, 1] = 0.0;
+      p[n, 2:K] = Pr(alpha_2, eta[n]);
+      loglik[n] = multinom_coef[n] + log_lik_n(p[n, 2:K], y[n, 2:K]);
+    } else if (z[n] == 3) {
+      p[n, 1] = 0.0;
+      p[n, 2] = 0.0;
+      p[n, 3:K] = Pr(alpha_3, eta[n]);  
+      loglik[n] = multinom_coef[n] + log_lik_n(p[n, 3:K], y[n, 3:K]);
+    } else if (z[n] == 4) {
+      p[n, 1] = 0.0;
+      p[n, 2] = 0.0;
+      p[n, 3] = 0.0;
+      p[n, 4:K] = Pr(alpha_4, eta[n]);  
+      loglik[n] = multinom_coef[n] + log_lik_n(p[n, 4:K], y[n, 4:K]);
+    } else if (z[n] == 5) {
+      p[n, 1] = 0.0;
+      p[n, 2] = 0.0;
+      p[n, 3] = 0.0;
+      p[n, 4] = 0.0;
+      p[n, 5:K] = Pr(alpha_5, eta[n]);  
+      loglik[n] = multinom_coef[n] + log_lik_n(p[n, 5:K], y[n, 5:K]);
+    }
   }
-  loglik = multinom_coef + log_lik(p, y);
 }
 
 model {
   // Prior model
-  target += normal_lpdf(b_x | 0, 1);
-  for(k in 1:K-1) {
-    target += dirichlet_lpdf(p0[k] | prior_counts);
-  }
+  target += normal_lpdf(b_x | 0, 5)
+          + dirichlet_lpdf(p0_1 | prior_counts)
+          + dirichlet_lpdf(p0_2 | prior_counts[2:K])
+          + dirichlet_lpdf(p0_3 | prior_counts[3:K])
+          + dirichlet_lpdf(p0_4 | prior_counts[4:K])
+          + dirichlet_lpdf(p0_5 | prior_counts[5:K]);
+
   // Observational model
   if (!prior_only)
     target += loglik;
