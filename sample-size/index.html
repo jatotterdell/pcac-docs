@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.4.554">
+<meta name="generator" content="quarto-1.4.555">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -21,7 +21,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -213,11 +233,13 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#background" id="toc-background" class="nav-link active" data-scroll-target="#background">Background</a></li>
+  <li><a href="#outcome" id="toc-outcome" class="nav-link" data-scroll-target="#outcome">Outcome</a></li>
   <li><a href="#modelling" id="toc-modelling" class="nav-link" data-scroll-target="#modelling">Modelling</a></li>
   <li><a href="#power" id="toc-power" class="nav-link" data-scroll-target="#power">Power</a>
   <ul class="collapse">
   <li><a href="#binary" id="toc-binary" class="nav-link" data-scroll-target="#binary">Binary</a></li>
   <li><a href="#ordinal" id="toc-ordinal" class="nav-link" data-scroll-target="#ordinal">Ordinal</a></li>
+  <li><a href="#ordinal-with-baseline" id="toc-ordinal-with-baseline" class="nav-link" data-scroll-target="#ordinal-with-baseline">Ordinal with baseline</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -245,7 +267,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">May 17, 2024</p>
+      <p class="date-modified">June 17, 2024</p>
     </div>
   </div>
     
@@ -259,36 +281,80 @@ ul.task-list li input[type="checkbox"] {
 <section id="background" class="level2">
 <h2 class="anchored" data-anchor-id="background">Background</h2>
 </section>
+<section id="outcome" class="level2">
+<h2 class="anchored" data-anchor-id="outcome">Outcome</h2>
+<p>The paediatric cerebral performance category (PCPC) scale appears in <span class="citation" data-cites="Fiser1992">Fiser (<a href="#ref-Fiser1992" role="doc-biblioref">1992</a>)</span>. Table 1 of <span class="citation" data-cites="Fiser1992">Fiser (<a href="#ref-Fiser1992" role="doc-biblioref">1992</a>)</span> reports the PCPC as follows:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 75%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Score</th>
+<th>Category</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Normal</td>
+<td>Normal; at age-appropriate level; school-age child attending regular school classroom</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Mild disability</td>
+<td>Concious, alert, and able to interact at age-appropriate level; school-age child attending regular school classroom but grade perhaps not appropriate for age; possibility of mild neuro-logic deficit</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Moderate disability</td>
+<td>Concious; sufficient cerebral function for age-appropriate independent activities of daily life; school-age child attending special education classroom and/or learning deficit present</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Severe disability</td>
+<td>Concious; dependent on others for daily support because of impaired brain function</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Coma or vegetative state</td>
+<td>Any degree of coma without the presence of all brain death criteria; unawareness, even if awake in appearance, without interaction with environment; cerebral unresponsiveness and no evidence of cortex function (not aroused by verbal stimuli); possibility of some reflexive response, spontaneous eye-opening, and sleep-wake cycles</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Brain death</td>
+<td>Apnea, areflexia, and/or electroencephalographic silence</td>
+</tr>
+</tbody>
+</table>
+</section>
 <section id="modelling" class="level2">
 <h2 class="anchored" data-anchor-id="modelling">Modelling</h2>
 <p>Consider two options:</p>
 <ul>
-<li>binary: survival to discharge with favourable outcome</li>
-<li>ordinal: PCPC at discharge</li>
+<li>binary outcome: survival to hospital discharge with a favourable outcome (PCPC score of 1 or 2, or return to baseline score). Assume a logistic regression model.</li>
+<li>ordinal: PCPC score at discharge. Assume a proportional cumulative odds regression model</li>
 </ul>
 </section>
 <section id="power" class="level2">
 <h2 class="anchored" data-anchor-id="power">Power</h2>
-<ul>
-<li>sample size range from 400 to 800</li>
-<li>effect size range from 0.5 to 1</li>
-</ul>
+<p>The power calculations use data from <span class="citation" data-cites="Ushpol2024">Ushpol et al. (<a href="#ref-Ushpol2024" role="doc-biblioref">2024</a>)</span> to inform the assumptions.</p>
 <section id="binary" class="level3">
 <h3 class="anchored" data-anchor-id="binary">Binary</h3>
-<div class="cell">
-<div class="cell-output cell-output-stdout">
-<pre><code>99.941 sec elapsed</code></pre>
-</div>
-</div>
+<p>In <span class="citation" data-cites="Ushpol2024">Ushpol et al. (<a href="#ref-Ushpol2024" role="doc-biblioref">2024</a>)</span>, 424 of 787 participants survived to discharge with a favourable outcome. <a href="#fig-binary-power" class="quarto-xref">Figure&nbsp;1</a> shows the power curve for analysis assuming a logistic regression model for various odds ratios and sample sizes where a baseline proportion of 0.54 is assumed for the control group.</p>
+<p>A sample size of 400 (200 per arm) would have power 0.80 for an odds ratio of 1.79, for example, an increase in proportion from 0.54 to 0.68 for survival to discharge with a favourable outcome.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-simulated-binary-power" class="quarto-figure quarto-figure-center quarto-float anchored">
+<div id="fig-binary-power" class="quarto-figure quarto-figure-center quarto-float anchored">
 <figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-simulated-binary-power-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="index_files/figure-html/fig-simulated-binary-power-1.png" class="img-fluid figure-img" width="672">
+<div aria-describedby="fig-binary-power-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="index_files/figure-html/fig-binary-power-1.png" class="img-fluid figure-img" width="672">
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-simulated-binary-power-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1: Power for binary outcome by odds ratio and sample size. Assumes a probability of primary outcome of 0.54 in the control group.
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-binary-power-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Power for binary outcome by odds ratio and sample size. Assumes a probability of favourable outcome of 0.54 in the control group. For n = 400, power 0.80 for odds ratio of 1.79, i.e.&nbsp;increase from 0.54 to 0.68. For n = 800, power 0.80 for odds ratio of 1.50, i.e.&nbsp;increase from 0.54 to 0.64.
 </figcaption>
 </figure>
 </div>
@@ -297,12 +363,68 @@ Figure&nbsp;1: Power for binary outcome by odds ratio and sample size. Assumes a
 </section>
 <section id="ordinal" class="level3">
 <h3 class="anchored" data-anchor-id="ordinal">Ordinal</h3>
+<p><a href="#fig-pcpc-discharge" class="quarto-xref">Figure&nbsp;2</a> shows the distribution of PCPC scores at baseline and at discharge as reported in <span class="citation" data-cites="Ushpol2024">Ushpol et al. (<a href="#ref-Ushpol2024" role="doc-biblioref">2024</a>)</span>. The first row of <a href="#fig-ordinal-power" class="quarto-xref">Figure&nbsp;3</a> shows the power curve for analysis which correctly assumes a proportional cumulative odds model for various odds ratios and sample sizes where the baseline distribution for the control group is assumed to be as in <a href="#fig-pcpc-discharge" class="quarto-xref">Figure&nbsp;2</a>.</p>
+<p>A sample size of 400 (200 per arm) would have power 0.80 for an odds ratio of 1.67, for example. The change in distribution of PCPC scores which correspond to such an odds ratio are shown in the second row of the figure. For example, a reduction from 0.40 with PCPC scores of 6 to ~0.29 with scores of 6.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-pcpc-discharge" class="quarto-figure quarto-figure-center quarto-float anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pcpc-discharge-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="index_files/figure-html/fig-pcpc-discharge-1.png" class="img-fluid figure-img" width="480">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pcpc-discharge-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Example distribution of PCPC scores at discharge.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-ordinal-power" class="quarto-figure quarto-figure-center quarto-float anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ordinal-power-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="index_files/figure-html/fig-ordinal-power-1.png" class="img-fluid figure-img" width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ordinal-power-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Power for ordinal outcome by cumulative odds ratio and sample size. Assumes a distribution of PCPC at discharge as in the second row. For n = 400, power 0.80 for odds ratio of 1.67. For n = 800, power 0.80 for odds ratio of 1.44.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="ordinal-with-baseline" class="level3">
+<h3 class="anchored" data-anchor-id="ordinal-with-baseline">Ordinal with baseline</h3>
+<p><span class="citation" data-cites="Ushpol2024">Ushpol et al. (<a href="#ref-Ushpol2024" role="doc-biblioref">2024</a>)</span> does not provide the joint distribution of PCPC scores at baseline and discharge, but we can get a rough idea. We know that 424 / 787 had a favourable outcome. We also know that 358 had a score of 1 or 2 at baseline. This means that 66 participants were “favourable” because despite having a score greater than 2 at discharge, this score was equal to or better than their baseline score. The joint distribution might look something like</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-pcpc-baseline-discharge" class="quarto-figure quarto-figure-center quarto-float anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pcpc-baseline-discharge-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="index_files/figure-html/fig-pcpc-baseline-discharge-1.png" class="img-fluid figure-img" width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pcpc-baseline-discharge-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Example distribution of PCPC at discharge conditional on PCPC at baseline.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+
 
 
 </section>
 </section>
 
-</main> <!-- /main -->
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-Fiser1992" class="csl-entry" role="listitem">
+Fiser, Debra Henry. 1992. <span>“Assessing the Outcome of Pediatric Intensive Care.”</span> <em>The Journal of Pediatrics</em> 121 (1): 68–74. <a href="https://doi.org/10.1016/s0022-3476(05)82544-2">https://doi.org/10.1016/s0022-3476(05)82544-2</a>.
+</div>
+<div id="ref-Ushpol2024" class="csl-entry" role="listitem">
+Ushpol, A, S Je, D Niles, T Majmudar, M Kirschen, J del Castillo, C Buysse, A Topjian, V Nadkarni, and S Gangadharan. 2024. <span>“Association of Blood Pressure with Neurologic Outcome at Hospital Discharge After Pediatric Cardiac Arrest Resuscitation.”</span> <em>Resuscitation</em> 194 (January): 110066. <a href="https://doi.org/10.1016/j.resuscitation.2023.110066">https://doi.org/10.1016/j.resuscitation.2023.110066</a>.
+</div>
+</div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
