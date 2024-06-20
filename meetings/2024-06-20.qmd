@@ -1,0 +1,13 @@
+---
+title: 2024-06-20
+subtitle: Follow-up Meeting
+date: 2024-06-20
+date-modified: last-modified
+---
+
+- MAP targets vs blood pressure (systolic etc) targets
+- single high/low vs overall hypertensive burden (length of time at given target)
+- 3,000 arrest events since 2015
+- exclude PCPC of 5-6 at baseline?
+- compliance on pediRES-Q means hitting target for first 96 hours
+- pilot study to assess whether the MAP targets can actually be achieved
